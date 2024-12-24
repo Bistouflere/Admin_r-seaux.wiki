@@ -1,3 +1,3 @@
-Bongartz Maxime HE202224
-Truong Timothy
-Ladrière Guillaume
+- Bongartz Maxime HE202224
+- Truong Timothy
+- Ladrière Guillaume
