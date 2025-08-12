@@ -1,5 +1,5 @@
 # Objectif
-Nous allons mettre en place un cluster composé de deux proxmox.
+Nous allons mettre en place un cluster composé de deux proxmox et migrer une machine sur le seconds proxmox.
 
 # Créer un 2eme proxmox
 - même étapes qu'au tp01 mais en changeant les IPs et le nom de l'hyperviseur.
