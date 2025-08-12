@@ -1,5 +1,6 @@
-# TP02
-## 1) Créer un 2eme proxmox
+##
+
+## Créer un 2eme proxmox
 - même étapes qu'au tp01 mais en changant les ips et le nom de l'hyperviseur.
 ## 2) Créer 3 nouveau linux bridges pour chaques proxmox
 - san connecté au `san`
