@@ -45,7 +45,7 @@ Pour cela il suffit de suivre les même étapes d'installation du proxmox qu'au 
 ![image](https://github.com/user-attachments/assets/de2abcc2-98e4-4fe9-8021-0ba8e30ebc28)
 
 # Migration 
-Ce qu'on va faire maintenant, c'est migrer une machine virtuelle de l'hyperviseur 1 au 2. On choisi de migrer VM2. Ensuite on pourra vérifier la connectivité entre VM1 dans l'hyp1 et VM2 dans l'hyp2.
+Ce qu'on va faire maintenant, c'est migrer une machine virtuelle de l'hyperviseur 1 au 2. On a choisi de migrer VM2. Ensuite on pourra vérifier la connectivité entre VM1 dans l'hyp1 et VM2 dans l'hyp2.
 
 ## Paramètres et stockages du cluster  
 - Pour ça il faut changer certains paramètres dans le cluster : 
