@@ -1,10 +1,10 @@
 # Objectif
 Nous allons mettre en place un cluster composé de deux proxmox et migrer une machine sur le seconds proxmox.
 
-# Créer un 2eme proxmox
+# Configuration des environnements proxmox
 - même étapes qu'au tp01 mais en changeant les IPs et le nom de l'hyperviseur.
 
-# Créer ces nouveau linux bridges pour chaque proxmox
+# Créer des nouveaux linux bridges pour chaque proxmox
 - lan connecté au `lan` (déjà le cas sur hyp1)
 - san connecté au `san`
 - migration connecté au `mig`
@@ -29,7 +29,7 @@ Nous allons mettre en place un cluster composé de deux proxmox et migrer une ma
 - hyperviseur 2 :
 ![image](https://github.com/user-attachments/assets/2ee616b1-63e3-429f-aa61-acc475f777e3)
 
-## 3) Mise en place du cluster
+# Mise en place du cluster
 ### Création d'un cluster
 - Sur l'hyperviseur 1 on va faire `Create Cluster`
 ![image](https://github.com/user-attachments/assets/9d9f30ac-cccf-49f8-82bb-6f40a301b7f2)
