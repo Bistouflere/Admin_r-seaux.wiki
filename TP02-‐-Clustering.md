@@ -2,7 +2,8 @@
 Nous allons mettre en place un cluster composé de deux proxmox et migrer une machine sur le seconds proxmox.
 
 # Configuration des environnements proxmox
-- même étapes qu'au tp01 mais en changeant les IPs et le nom de l'hyperviseur.
+## Installation d'un 2eme hyperviseur
+Pour cela il suffit de suivre les même étapes d'installation du proxmox qu'au TP01 mais en changeant les IPs et le nom de l'hyperviseur.
 
 # Créer des nouveaux linux bridges pour chaque proxmox
 - lan connecté au `lan` (déjà le cas sur hyp1)
