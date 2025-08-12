@@ -1,13 +1,15 @@
-##
+# Objectif
+Nous allons mettre en place un cluster composé de deux proxmox.
 
-## Créer un 2eme proxmox
-- même étapes qu'au tp01 mais en changant les ips et le nom de l'hyperviseur.
-## 2) Créer 3 nouveau linux bridges pour chaques proxmox
+# Créer un 2eme proxmox
+- même étapes qu'au tp01 mais en changeant les IPs et le nom de l'hyperviseur.
+
+# Créer ces nouveau linux bridges pour chaque proxmox
+- lan connecté au `lan` (déjà le cas sur hyp1)
 - san connecté au `san`
 - migration connecté au `mig`
-- lan connecté au `lan`
 
-### Pour se simplifier la tâche on va créer un tableau qui contiens toutes les infos pour créer tout les bridges
+## Pour se simplifier la tâche on va créer un tableau qui contiens toutes les infos pour créer tout les bridges
 - Pour chaques bridges on dois trouver les mac adresses et leurs nom d'interfaces associées. Voici comment faire : 
 ![image](https://github.com/user-attachments/assets/ea57c684-70f1-464c-ad7b-6484774ce629)
 - Il faut faire ça pour les bridges des deux hyperviseurs, une fois toutes les infos trouvées on a un tableau complet
