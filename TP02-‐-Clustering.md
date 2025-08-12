@@ -10,7 +10,7 @@ Pour cela il suffit de suivre les même étapes d'installation du proxmox qu'au 
 - san connecté au `san`
 - migration connecté au `mig`
 
-## Pour se simplifier la tâche on va créer un tableau qui contiens toutes les infos pour créer tout les bridges
+### Pour se simplifier la tâche on va créer un tableau qui contiens toutes les infos pour créer tout les bridges
 - Pour chaques bridges on dois trouver les mac adresses et leurs nom d'interfaces associées. Voici comment faire : 
 ![image](https://github.com/user-attachments/assets/ea57c684-70f1-464c-ad7b-6484774ce629)
 - Il faut faire ça pour les bridges des deux hyperviseurs, une fois toutes les infos trouvées on a un tableau complet
@@ -31,12 +31,12 @@ Pour cela il suffit de suivre les même étapes d'installation du proxmox qu'au 
 ![image](https://github.com/user-attachments/assets/2ee616b1-63e3-429f-aa61-acc475f777e3)
 
 # Mise en place du cluster
-### Création d'un cluster
+## Création d'un cluster
 - Sur l'hyperviseur 1 on va faire `Create Cluster`
 ![image](https://github.com/user-attachments/assets/9d9f30ac-cccf-49f8-82bb-6f40a301b7f2)
 ![image](https://github.com/user-attachments/assets/b907b823-6deb-4c72-b864-d71f5c2371d7)
 
-### Rejoindre le cluster
+## Rejoindre le cluster
 - ensuite on va copier les information qui nous permeteront de rejoindre le cluster avec d'autres hyperviseurs, pour ça on clique sur notre nouveau cluster puis on copie les information permetant de le rejoindre dans ![image](https://github.com/user-attachments/assets/756bba8e-0578-4754-8a08-4e25f3e7990d)
 - on va maintenant sur l'hyperviseur qu'on veut joindre au cluster dans notre cas, le 2ème hyperviseur. On va encore dans `Datacenter>Cluster` et on clique sur `Join Cluster`
 ![image](https://github.com/user-attachments/assets/a2574820-831c-4f53-93d6-fa7c8b02fb14)
@@ -44,9 +44,10 @@ Pour cela il suffit de suivre les même étapes d'installation du proxmox qu'au 
 ![image](https://github.com/user-attachments/assets/d0267d21-5ca3-497b-91da-55ca751fddea)
 ![image](https://github.com/user-attachments/assets/de2abcc2-98e4-4fe9-8021-0ba8e30ebc28)
 
-## 4) Migration 
+# Migration 
 Ce qu'on va faire maitenant, c'est migrer une machine virtuelle de l'hyperviseur 1 au 2 puis vérifier la conectivité entre un VM de l'hyp1 à une VM de l'hyp2
-### Paramètres et stockages du cluster  
+
+## Paramètres et stockages du cluster  
 - Pour ça il faut changer certains paramètres dans le cluster : 
 - On mets le réseau de migration sur notre bridge de migration
 ![image](https://github.com/user-attachments/assets/709b3961-0e68-480c-9da9-625fba6a1534)
@@ -55,7 +56,7 @@ Ce qu'on va faire maitenant, c'est migrer une machine virtuelle de l'hyperviseur
 - On créer un espace de stockage LVM
 ![image](https://github.com/user-attachments/assets/bf73c201-41de-4774-8861-0c18afa889dd)
 
-### Migration d'une VM
+## Migration d'une VM
 - On change le bridges des VM pour être sur le bridge `LAN` (au lieu des vmbrs)
 ![image](https://github.com/user-attachments/assets/e4858a49-78b7-4cd0-a2f1-19d7a8ff1869)
 - On clique droit sur la VM en question et on clique sur migrer <br>
@@ -66,7 +67,7 @@ Ce qu'on va faire maitenant, c'est migrer une machine virtuelle de l'hyperviseur
 ![image](https://github.com/user-attachments/assets/8292bb74-f4ef-470d-97df-1f30dfd65c3b)
 ![image](https://github.com/user-attachments/assets/c9f03bd6-d490-4c5d-921d-7508c9025b34)
 
-### Tester la conectivité de la VM 1 (sur hyp1) à 2 (sur hyp2) 
+## Tester la conectivité de la VM 1 (sur hyp1) à 2 (sur hyp2) 
 - ça fonctionne
 ![image](https://github.com/user-attachments/assets/aaa670f8-8f54-4aec-960d-2895eec22f3f)
 
