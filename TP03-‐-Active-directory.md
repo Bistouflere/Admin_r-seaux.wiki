@@ -39,6 +39,7 @@ puis au niveau du datacenter on modifie pour choisir un stockage de type iso uni
 
 ### créations de VMs windows
 Tout d'abord on télécharge l'ISO d'une VM windows, par exemple : `https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtiowin.iso`
+<img alt="image" src="https://github.com/user-attachments/assets/d01cab9e-a461-4548-836f-10ffc6e69cfb" />
 
 <img  alt="image" src="https://github.com/user-attachments/assets/f9f21fdb-edd9-498e-accf-da2cef66faed" />
 
