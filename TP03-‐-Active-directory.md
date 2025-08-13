@@ -31,6 +31,10 @@ creer un disk directory
 <img alt="image" src="https://github.com/user-attachments/assets/502a2407-a8c4-48e1-9e88-f58a36be8dfc" />
 on choisi le Filesystem : XFS car il a de meilleures performances sur le gros fichiers comme les images iso
 
+<img width="603" height="316" alt="image" src="https://github.com/user-attachments/assets/eee501d7-a32e-47c8-9b37-a5fd0127270b" />
+puis au niceau du datacenter on modifie pour choisir un stockage de type iso
+
+
 ### créations de VMs windows
 
 ### configurations
