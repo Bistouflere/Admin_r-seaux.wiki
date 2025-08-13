@@ -53,5 +53,8 @@ résumé :
 
 <img alt="image" src="https://github.com/user-attachments/assets/ac3a0bac-b627-49a4-90c6-e07e8a5deac0" />
 
+iso windows server :
+<img alt="image" src="https://github.com/user-attachments/assets/3ea25599-ff59-4be5-a6e6-4dba46f34781" />
+
 
 ### configurations
