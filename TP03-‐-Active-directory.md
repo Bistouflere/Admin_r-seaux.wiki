@@ -21,6 +21,7 @@ ensuite on wipe les disks
 
 <img alt="image" src="https://github.com/user-attachments/assets/22674670-6ead-4bd6-a28d-781e7ba1efd7" />
 
+on a plus de ZFS
 
 
 ### créations de VMs windows
