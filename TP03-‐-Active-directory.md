@@ -17,6 +17,9 @@ les stockages sont utilisés, il faut d'abords supprimer le stockage VMs
 <img alt="image" src="https://github.com/user-attachments/assets/083262ee-59b7-4c75-b3f2-02d1e51b92d5" />
 <img alt="image" src="https://github.com/user-attachments/assets/d46bd795-9c55-43af-b679-5a87e6b1c152" />
 
+ensuite on wipe les disks
+
+<img alt="image" src="https://github.com/user-attachments/assets/22674670-6ead-4bd6-a28d-781e7ba1efd7" />
 
 
 
