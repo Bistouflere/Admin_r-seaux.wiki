@@ -25,6 +25,10 @@ on a plus de ZFS
 
 <img alt="image" src="https://github.com/user-attachments/assets/747fcf9a-7d50-4379-9483-cc1690ed4e67" />
 
+creer un disk directory
+
+<img alt="image" src="https://github.com/user-attachments/assets/84747e68-78ea-408f-af54-c512b8cb5f37" />
+
 
 ### créations de VMs windows
 
