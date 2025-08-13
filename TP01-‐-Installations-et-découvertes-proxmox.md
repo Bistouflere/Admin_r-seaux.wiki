@@ -83,7 +83,8 @@ Nous allons mettre en place un petit réseau composé de 3 VMs :
 ## VM3
 - carte réseau 1 : 192.168.1.254/24 connectée au bridge `lan` sur le VLAN 421
 - carte réseau 2 : 192.168.2.254/24 connectée au bridge `lan` sur le VLAN 422
-- carte réseau 3 : 172.16.0.142/24 connectée au bridge `vmbr0` (internet)
+- carte réseau 3 : 172.16.0.50/24 connectée au bridge `vmbr0` (internet)
+- gateway : ip route add default via 172.16.0.1
 - activer le routage : `vi /etc/sysctl.conf` -> décommenter cette ligne `#net.ipv4.ip_forward=1` -> `sysctl -p`
 
 ## Résultat 
