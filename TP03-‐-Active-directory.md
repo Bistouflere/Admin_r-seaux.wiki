@@ -12,9 +12,10 @@ on vide puis on supprime les 2 ZFS
 <img alt="image" src="https://github.com/user-attachments/assets/130580ae-d5db-4b7c-b81d-387c6f24b1dc" />
 <img alt="image" src="https://github.com/user-attachments/assets/3d249d1d-eba9-46f3-9d4d-1d3aee6f1333" />
 
-les stockages sont utilisés, il faut alors détache les VMs
+les stockages sont utilisés, il faut d'abords supprimer le stockage VMs
 
-<img width="835" height="394" alt="image" src="https://github.com/user-attachments/assets/43c9c32d-1c76-4622-803f-c9fff2e2d3da" />
+<img alt="image" src="https://github.com/user-attachments/assets/083262ee-59b7-4c75-b3f2-02d1e51b92d5" />
+
 
 
 ### créations de VMs windows
