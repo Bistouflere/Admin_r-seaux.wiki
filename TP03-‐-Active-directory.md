@@ -42,5 +42,7 @@ Tout d'abord on télécharge l'ISO d'une VM windows, par exemple : `https://fedo
 
 <img  alt="image" src="https://github.com/user-attachments/assets/f9f21fdb-edd9-498e-accf-da2cef66faed" />
 
+<img  alt="image" src="https://github.com/user-attachments/assets/7c6cbae5-f44d-496f-875b-d44ec51ed605" />
+
 
 ### configurations
