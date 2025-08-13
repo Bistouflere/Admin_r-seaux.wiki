@@ -23,6 +23,8 @@ ensuite on wipe les disks
 
 on a plus de ZFS
 
+<img alt="image" src="https://github.com/user-attachments/assets/747fcf9a-7d50-4379-9483-cc1690ed4e67" />
+
 
 ### créations de VMs windows
 
