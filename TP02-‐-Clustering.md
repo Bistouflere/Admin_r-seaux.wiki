@@ -73,8 +73,7 @@ Ce qu'on va faire maintenant, c'est migrer une machine virtuelle de l'hyperviseu
 
 # Setup final
 ## Schéma
-<img width="731" height="511" alt="AdminIII drawio (1)" src="https://github.com/user-attachments/assets/f705ba37-4dc1-42aa-9f84-72825e8e8ad3" />
-
+<img width="731" height="511" alt="AdminIII drawio (2)" src="https://github.com/user-attachments/assets/b0622902-5730-43d0-9e98-f8db17d40dd6" />
 
 ## Explications 
 
