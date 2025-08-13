@@ -39,4 +39,5 @@ puis au niveau du datacenter on modifie pour choisir un stockage de type iso uni
 
 ### créations de VMs windows
 
+
 ### configurations
