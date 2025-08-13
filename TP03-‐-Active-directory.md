@@ -28,7 +28,8 @@ on a plus de ZFS
 creer un disk directory
 
 <img alt="image" src="https://github.com/user-attachments/assets/84747e68-78ea-408f-af54-c512b8cb5f37" />
-
+<img width="297" height="209" alt="image" src="https://github.com/user-attachments/assets/95b36d0f-675a-4f0c-b76f-4e700f186675" />
+on choisi le Filesystem : XFS car il a de meilleures performances sur le gros fichiers comme les images iso
 
 ### créations de VMs windows
 
