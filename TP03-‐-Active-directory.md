@@ -7,6 +7,8 @@ Nous allons mettre en place un active directory sur nos hyperviseurs.
 ## Intallation de machines windows 
 ### modification de l'espace stockage 
 <img width="1355" height="649" alt="image" src="https://github.com/user-attachments/assets/45000bb3-acfa-41a2-82cf-707f5a258884" />
+on vide puis on supprime les 2 ZFS
+<img width="1644" height="655" alt="image" src="https://github.com/user-attachments/assets/e0d6e8bb-3453-4344-bba7-cd225010937b" />
 
 
 ### créations de VMs windows
