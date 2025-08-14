@@ -69,5 +69,9 @@ iso windows server :
 
 <img alt="image" src="https://github.com/user-attachments/assets/82318fff-8b14-4ee2-8c5a-7f9747b0de64" />
 
+dans la config on a décidé de prendre window standard desktop experience
+
+<img alt="image" src="https://github.com/user-attachments/assets/3c97102e-4e3f-401a-8709-f727cc345156" />
+
 
 ### configurations
