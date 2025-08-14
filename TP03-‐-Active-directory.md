@@ -63,6 +63,7 @@ iso windows server :
 <img alt="image" src="https://github.com/user-attachments/assets/3859bac8-ad8d-48d5-95af-50658d9249f9" />
 <img alt="image" src="https://github.com/user-attachments/assets/66e75889-1726-40a1-ac3b-15a817d544aa" />
 <img alt="image" src="https://github.com/user-attachments/assets/20ccf941-b9a8-4e11-9719-a576a0793399" />
+<img alt="image" src="https://github.com/user-attachments/assets/3ab601ea-09a6-4d71-b2e2-87132b9b15db" />
 
 
 ### configurations
