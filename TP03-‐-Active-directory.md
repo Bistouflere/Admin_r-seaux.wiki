@@ -118,3 +118,4 @@ on renomme le server :
 
 <img width="912" height="686" alt="image" src="https://github.com/user-attachments/assets/4894c745-317e-4ef2-b6a2-87c304208481" />
 
+<img width="908" height="690" alt="image" src="https://github.com/user-attachments/assets/167fbcb9-8701-45ee-be7e-e1b7c0fbdb56" />
