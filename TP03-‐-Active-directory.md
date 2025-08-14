@@ -74,5 +74,6 @@ dans la config on a décidé de prendre window standard desktop experience
 <img alt="image" src="https://github.com/user-attachments/assets/3c97102e-4e3f-401a-8709-f727cc345156" />
 <img alt="image" src="https://github.com/user-attachments/assets/3ccdccee-257b-452d-8f2f-b6ae5ac0aeee" />
 
+et voilà notre VM est correctement installée, maintenant on refais exactement la même chose pour en avoir 2
 
 ### configurations
