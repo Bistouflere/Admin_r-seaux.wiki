@@ -65,5 +65,6 @@ iso windows server :
 <img alt="image" src="https://github.com/user-attachments/assets/20ccf941-b9a8-4e11-9719-a576a0793399" />
 <img alt="image" src="https://github.com/user-attachments/assets/3ab601ea-09a6-4d71-b2e2-87132b9b15db" />
 
+- probleme : quand la VM windows démarrait elle crashait intantanément après le boot. Enfaite c'était parce que j'avais mis trop de mémoire (8192) et que l'hyperviseur n'avait plus de ressources.
 
 ### configurations
