@@ -109,3 +109,9 @@ après avoir installé les drivers, on peut configurer notre machine
 <img width="914" height="688" alt="image" src="https://github.com/user-attachments/assets/9645637d-f694-4f69-86d2-3572d671f85a" />
 <img width="357" height="408" alt="image" src="https://github.com/user-attachments/assets/a5784db1-6c9e-4de4-bb6b-fa10f44d0121" />
 
+on renomme le server :
+
+<img width="914" height="689" alt="image" src="https://github.com/user-attachments/assets/ace8004e-8234-4c1f-b6c5-d2e3ce5cf777" />
+
+
+
