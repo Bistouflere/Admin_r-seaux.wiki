@@ -102,3 +102,8 @@ Reste pour hyperviseur | Proxmox + overhead | ~1 Go | 2 vCPU (ou juste laisser l
 et voilà notre VM est correctement installée, maintenant on refais exactement la même chose pour en avoir 2
 
 ### configurations
+
+après avoir installé les drivers, on peut configurer notre machine 
+
+<img width="914" height="690" alt="image" src="https://github.com/user-attachments/assets/a9e644eb-c0da-49d6-81d2-1fa7868172cd" />
+
