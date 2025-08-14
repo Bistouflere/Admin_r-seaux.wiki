@@ -122,4 +122,5 @@ on renomme le server :
 
 le probleme actuel est que le serveur ne peut pas pinginternet, j'ai découvert qu'il faut faire de la nat avec le linux pour rediriger vers internet si besoin
 
+<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/61bf8b71-6acc-43a1-98f6-4e9783a127ba" />
 
