@@ -81,6 +81,7 @@ voici les configs finales :
 
 ajouter les drivers : 
 <img alt="image" src="https://github.com/user-attachments/assets/01f45519-5d53-43d5-8a80-a450b4d385cf" />
+<img alt="image" src="https://github.com/user-attachments/assets/6c5fa1e5-b95a-4909-a503-995bb27ceeaf" />
 
 
 
