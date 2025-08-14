@@ -114,5 +114,6 @@ on renomme le server :
 <img width="914" height="689" alt="image" src="https://github.com/user-attachments/assets/ace8004e-8234-4c1f-b6c5-d2e3ce5cf777" />
 <img width="911" height="688" alt="image" src="https://github.com/user-attachments/assets/b8bd069a-9dea-4a71-8ea5-f8909ed0871e" />
 
+<img width="911" height="689" alt="image" src="https://github.com/user-attachments/assets/a358b550-c553-4841-bb2f-2a0793ced89a" />
 
 
