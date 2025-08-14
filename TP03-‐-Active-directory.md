@@ -83,7 +83,20 @@ ajouter les drivers :
 <img alt="image" src="https://github.com/user-attachments/assets/01f45519-5d53-43d5-8a80-a450b4d385cf" />
 <img alt="image" src="https://github.com/user-attachments/assets/6c5fa1e5-b95a-4909-a503-995bb27ceeaf" />
 
+répartir les ressources :
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+VM | Rôle principal | RAM conseillée | CPU conseillés
+-- | -- | -- | --
+VM1 – Windows Server DC | Domain Controller + AD DS + DNS + DHCP + File Sharing | 4 Go | 3 vCPU
+VM2 – Windows Server Client | Machine membre du domaine pour test | 2 Go | 2 vCPU
+VM3 – Debian Router | Routage réseau entre tes réseaux virtuels | 1 Go | 1 vCPU
+Reste pour hyperviseur | Proxmox + overhead | ~1 Go | 2 vCPU (ou juste laisser le CPU libre)
 
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 et voilà notre VM est correctement installée, maintenant on refais exactement la même chose pour en avoir 2
