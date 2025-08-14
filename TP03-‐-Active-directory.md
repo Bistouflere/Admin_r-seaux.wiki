@@ -79,6 +79,9 @@ voici les configs finales :
 <img alt="image" src="https://github.com/user-attachments/assets/d5d18052-69eb-4df0-97a2-bc3cc9a74fbd" />
 <img alt="image" src="https://github.com/user-attachments/assets/58b17944-cd3c-4400-b181-24c45f17e366" />
 
+ajouter les drivers : 
+<img alt="image" src="https://github.com/user-attachments/assets/01f45519-5d53-43d5-8a80-a450b4d385cf" />
+
 
 
 
