@@ -103,26 +103,22 @@ Voici tout ce que vous pouvez faire pour que ça puisse booter :
 - Si la VM crash au démarrage, ça peut être parce que elle prends trop de ressource, alors l'hyperviseur la coupe pour libérer des ressource. Il faut alors lui allouer moins de ressources ou lui en mettre plus à disposition (libérer l'hyperviseur ou l'upgrader si possible).
 </details>
 
+- On boot la VM puis on suit le programme d'installation de Windows, on choisi `Windows standard desktop experience`
 
-
-
-
-<img alt="image" src="https://github.com/user-attachments/assets/82318fff-8b14-4ee2-8c5a-7f9747b0de64" />
-
-dans la config on a décidé de prendre window standard desktop experience
-
+<details>
+<summary>Images</summary>
 <img alt="image" src="https://github.com/user-attachments/assets/3c97102e-4e3f-401a-8709-f727cc345156" />
 <img alt="image" src="https://github.com/user-attachments/assets/3ccdccee-257b-452d-8f2f-b6ae5ac0aeee" />
+</details>
 
-voici les configs finales :
+- On ajoute les drivers pour pouvoir configurer les réseaux (`https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso`)
 
-<img alt="image" src="https://github.com/user-attachments/assets/d5d18052-69eb-4df0-97a2-bc3cc9a74fbd" />
-<img alt="image" src="https://github.com/user-attachments/assets/58b17944-cd3c-4400-b181-24c45f17e366" />
+<details>
+<summary>Ajouter les drivers</summary>
 
-ajouter les drivers : 
 <img alt="image" src="https://github.com/user-attachments/assets/01f45519-5d53-43d5-8a80-a450b4d385cf" />
 <img alt="image" src="https://github.com/user-attachments/assets/6c5fa1e5-b95a-4909-a503-995bb27ceeaf" />
-
+</details>
 
 
 
