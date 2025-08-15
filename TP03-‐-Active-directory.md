@@ -3,6 +3,7 @@ Nous allons mettre en place un active directory sur nos hyperviseurs.
 
 # Configuration de notre réseau 
 ## Modification stockage
+
 Nous n'auront plus besoin que de la VM linux qui se charge de router donc nous pouvons supprimer les 2 autres VMs. Ensuite il nous faut un stokage qui pourra accueillir des ISO relativement volumineuses. Pour ça on commence par vider l'ancien stockage : 
 
 - On supprime le stockage VMs dans l'espace ZFS
@@ -47,6 +48,7 @@ Note : on a aussi téléchargé une ISO de drivers qui nous sera utile plus tard
 
 
 ## Installations des VMs Windows Server
+
 Pour gérer notre active directory on aura besoin d'une VM Windows server qui fera office de domain controller et hébergera des services comme AD, DHCP, DNS. Nous aurons aussi un client, pour plus de simplicité il utilisera la même ISO que le server. Voici les manips à faire pour installer les VMs Windows server :
 
 - On clique sur `Create VM` et on choisi notre image ISO
@@ -119,6 +121,12 @@ Voici tout ce que vous pouvez faire pour que ça puisse booter :
 <img alt="image" src="https://github.com/user-attachments/assets/01f45519-5d53-43d5-8a80-a450b4d385cf" />
 <img alt="image" src="https://github.com/user-attachments/assets/6c5fa1e5-b95a-4909-a503-995bb27ceeaf" />
 </details>
+
+## Mise en réseau des VMs
+
+### Schéma
+
+### Explications
 
 
 
