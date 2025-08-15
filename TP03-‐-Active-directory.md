@@ -36,16 +36,39 @@ on choisi le Filesystem : XFS car il a de meilleures performances sur les gros f
 puis au niveau du datacenter on modifie pour choisir un stockage de type iso uniquement et un choisi nos 2 hypervieurs
 </details>
 
+- On clique sur notre directory et on y télécharge notre ISO 
+
+iso windows server :
+
+
 ## Installations des VMs Windows Server
-Pour gérer notre active directory on aura besoin d'une VM Windows server qui fera office de domain controller et hébergera des services comme AD, DHCP, DNS. Nous aurons aussi un client, pour plus de simplicité il utilisera la même ISO que le server. Voici les manips à faire pour installer une VM Windows server.
+Pour gérer notre active directory on aura besoin d'une VM Windows server qui fera office de domain controller et hébergera des services comme AD, DHCP, DNS. Nous aurons aussi un client, pour plus de simplicité il utilisera la même ISO que le server. Voici les manips à faire pour installer une VM Windows server :
 
 <details>
 <summary>Images</summary>
+
 </details>
-Tout d'abord on télécharge l'ISO d'une VM windows, par exemple : `https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtiowin.iso`
+
+- On télécharger l'ISO d'une VM Windows dans notre directory, par exemple : `https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtiowin.iso`
+
+<details>
+<summary>Images</summary>
 <img alt="image" src="https://github.com/user-attachments/assets/d01cab9e-a461-4548-836f-10ffc6e69cfb" />
 
-<img  alt="image" src="https://github.com/user-attachments/assets/f9f21fdb-edd9-498e-accf-da2cef66faed" />
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/3ea25599-ff59-4be5-a6e6-4dba46f34781" />
+<img alt="image" src="https://github.com/user-attachments/assets/b1eefea4-8286-4ef2-85af-ea79dcd8a9a9" />
+<img alt="image" src="https://github.com/user-attachments/assets/8a2ee9a5-13b9-425b-8950-05b4625d35b6" />
+<img alt="image" src="https://github.com/user-attachments/assets/6f8c3b01-9ad1-4df5-be98-0adee25afe41" />
+<img alt="image" src="https://github.com/user-attachments/assets/6f9e6b58-b29b-472c-94dc-4fb284a86394" />
+<img alt="image" src="https://github.com/user-attachments/assets/6ebce710-60fc-4856-81ac-bcf169d9ede2" />
+<img alt="image" src="https://github.com/user-attachments/assets/3859bac8-ad8d-48d5-95af-50658d9249f9" />
+<img alt="image" src="https://github.com/user-attachments/assets/66e75889-1726-40a1-ac3b-15a817d544aa" />
+<img alt="image" src="https://github.com/user-attachments/assets/20ccf941-b9a8-4e11-9719-a576a0793399" />
+<img alt="image" src="https://github.com/user-attachments/assets/3ab601ea-09a6-4d71-b2e2-87132b9b15db" />
+</details>
+
 
 <img alt="image" src="https://github.com/user-attachments/assets/7c6cbae5-f44d-496f-875b-d44ec51ed605" />
 <img alt="image" src="https://github.com/user-attachments/assets/e8da5e6d-2a38-4d58-b52f-58f2260e543a" />
@@ -57,17 +80,7 @@ résumé :
 
 <img alt="image" src="https://github.com/user-attachments/assets/ac3a0bac-b627-49a4-90c6-e07e8a5deac0" />
 
-iso windows server :
-<img alt="image" src="https://github.com/user-attachments/assets/3ea25599-ff59-4be5-a6e6-4dba46f34781" />
-<img alt="image" src="https://github.com/user-attachments/assets/b1eefea4-8286-4ef2-85af-ea79dcd8a9a9" />
-<img alt="image" src="https://github.com/user-attachments/assets/8a2ee9a5-13b9-425b-8950-05b4625d35b6" />
-<img alt="image" src="https://github.com/user-attachments/assets/6f8c3b01-9ad1-4df5-be98-0adee25afe41" />
-<img alt="image" src="https://github.com/user-attachments/assets/6f9e6b58-b29b-472c-94dc-4fb284a86394" />
-<img alt="image" src="https://github.com/user-attachments/assets/6ebce710-60fc-4856-81ac-bcf169d9ede2" />
-<img alt="image" src="https://github.com/user-attachments/assets/3859bac8-ad8d-48d5-95af-50658d9249f9" />
-<img alt="image" src="https://github.com/user-attachments/assets/66e75889-1726-40a1-ac3b-15a817d544aa" />
-<img alt="image" src="https://github.com/user-attachments/assets/20ccf941-b9a8-4e11-9719-a576a0793399" />
-<img alt="image" src="https://github.com/user-attachments/assets/3ab601ea-09a6-4d71-b2e2-87132b9b15db" />
+
 
 - probleme : quand la VM windows démarrait elle crashait intantanément après le boot. Enfaite c'était parce que j'avais mis trop de mémoire (8192) et que l'hyperviseur n'avait plus de ressources.
 
