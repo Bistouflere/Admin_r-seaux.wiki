@@ -176,7 +176,16 @@ faire la même chose pour l'autre vlan
 
 puis 
 
-on retourne sur le client windows et on peut voir qu'il a bien reçu son ip
+on retourne sur le client windows mais pour que le client puisse reçevoir son ip, étant donné qu'il est sur un autre vlan que le DC1, il faut ajouter un helper address sur le linux pour rediriger vers le DC1
+
+<img width="364" height="58" alt="image" src="https://github.com/user-attachments/assets/917cb185-8c82-49c0-8b62-c8602988c9fe" />
+
+`nano /etc/default/dhcp-helper`
+
+<img width="1097" height="812" alt="image" src="https://github.com/user-attachments/assets/2e041201-ddb9-41cb-9ac1-1bc299bf4528" />
+
+
+on peut voir qu'il a bien reçu son ip
 
 <img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/74f9a456-3e64-42e7-92c5-408dad7b9a14" />
 
