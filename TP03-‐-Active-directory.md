@@ -220,6 +220,12 @@ grâce au dhcp le client reçoit tout :
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/1a890852-20be-4b82-96a1-a65b81911f82" />
 <img width="670" height="475" alt="image" src="https://github.com/user-attachments/assets/037a77bf-ff38-45c3-a28e-e9263dab3b2b" />
 
+ensuite on peut tester RDP en l'activant d'abord son la machine server
+
+<img width="911" height="691" alt="image" src="https://github.com/user-attachments/assets/cf082da7-2997-4320-9127-065a0c6a3687" />
+<img width="907" height="686" alt="image" src="https://github.com/user-attachments/assets/6c60212f-f5ec-4c87-b25d-1d3bac91cc96" />
+
+
 
 
 ### Questions 
