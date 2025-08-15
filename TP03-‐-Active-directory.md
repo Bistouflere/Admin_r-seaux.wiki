@@ -216,6 +216,9 @@ grâce au dhcp le client reçoit tout :
 
 <img width="673" height="473" alt="image" src="https://github.com/user-attachments/assets/4f6b56fe-e944-4349-ba82-4debfb329799" />
 <img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/ba3cd9cd-18a0-4bf4-b449-cd8c2534e0c1" />
+<img width="673" height="472" alt="image" src="https://github.com/user-attachments/assets/f113f22e-bdf3-44b9-83dc-06f0e153a625" />
+<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/1a890852-20be-4b82-96a1-a65b81911f82" />
+<img width="670" height="475" alt="image" src="https://github.com/user-attachments/assets/037a77bf-ff38-45c3-a28e-e9263dab3b2b" />
 
 
 
