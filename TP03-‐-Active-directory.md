@@ -150,3 +150,5 @@ et avec la commande `dcdiag /test:DNS`
 <img width="873" height="619" alt="image" src="https://github.com/user-attachments/assets/9b8097b6-0c7d-4ad5-8c4b-43dc78d6b6fd" />
 
 les tests passent
+
+## Gestion de l’AD avec la console ADUC
