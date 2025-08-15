@@ -123,55 +123,52 @@ Voici tout ce que vous pouvez faire pour que ça puisse booter :
 </details>
 
 ## Mise en réseau des VMs
+### Configuration du server
+On va commencer par configurer le server car c'est lui qui fera DHCP et DNS. Voici les étapes.
 
-### Schéma
+- Renommer le server en "DC1" car il sera notre Domain Controller
 
-### Explications
+<details>
+<summary>Images</summary>
+<img width="914" height="689" alt="image" src="https://github.com/user-attachments/assets/ace8004e-8234-4c1f-b6c5-d2e3ce5cf777" />
+Puis redémarrer le serveur
+</details>
 
+- Configurer le bon fuseaux horaire 
 
+<details>
+<summary>Images</summary>
+<img width="911" height="688" alt="image" src="https://github.com/user-attachments/assets/b8bd069a-9dea-4a71-8ea5-f8909ed0871e" />
+</details>
 
+- Configurer un adressage IP statique dans le subnet de nos VMs (voir schéma) : l'IP du server sera `10.42.1.1`, il sera dans le VLAN 421. Sa passerelle est l'IP d'une interface du linux qui fait routeur `10.42.1.254`. Son DNS sera celui par défaut (de google) `8.8.8.8` ou `1.1.1.1`
 
-## Configurations des VMs
-
-# AD : mise en place et premières manips 
-
-
-
-# Brouillon
-## Intallation de machines windows 
-### créations de VMs windows
-
-répartir les ressources :
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-VM | Rôle principal | RAM conseillée | CPU conseillés
--- | -- | -- | --
-VM1 – Windows Server DC | Domain Controller + AD DS + DNS + DHCP + File Sharing | 4 Go | 3 vCPU
-VM2 – Windows Server Client | Machine membre du domaine pour test | 2 Go | 2 vCPU
-VM3 – Debian Router | Routage réseau entre tes réseaux virtuels | 1 Go | 1 vCPU
-Reste pour hyperviseur | Proxmox + overhead | ~1 Go | 2 vCPU (ou juste laisser le CPU libre)
-
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-
-et voilà notre VM est correctement installée, maintenant on refais exactement la même chose pour en avoir 2
-
-### configurations
-
-après avoir installé les drivers, on peut configurer notre machine 
-
+<details>
+<summary>Configuration IPs</summary>
 <img width="914" height="690" alt="image" src="https://github.com/user-attachments/assets/a9e644eb-c0da-49d6-81d2-1fa7868172cd" />
 <img width="914" height="688" alt="image" src="https://github.com/user-attachments/assets/9645637d-f694-4f69-86d2-3572d671f85a" />
+
+Mettre l'IP du server, sa gateway, et son DNS.
+
 <img width="357" height="408" alt="image" src="https://github.com/user-attachments/assets/a5784db1-6c9e-4de4-bb6b-fa10f44d0121" />
+</details>
 
-on renomme le server :
+- Configurer les rôles et "features" que le serveur va tenir : Active Directory Domain Service, DNS, DHCP, File Sharing.
 
-<img width="914" height="689" alt="image" src="https://github.com/user-attachments/assets/ace8004e-8234-4c1f-b6c5-d2e3ce5cf777" />
-<img width="911" height="688" alt="image" src="https://github.com/user-attachments/assets/b8bd069a-9dea-4a71-8ea5-f8909ed0871e" />
+<details>
+<summary>Configuration des rôles</summary>
+ajouter les roles et features 
+<img width="913" height="689" alt="image" src="https://github.com/user-attachments/assets/7108356d-50a3-47ad-ba67-ae885d38c6f8" />
 
+
+
+<img width="700" height="501" alt="image" src="https://github.com/user-attachments/assets/bad6c5f7-e5e2-4588-a30a-e09224981520" />
+<img width="700" height="501" alt="image" src="https://github.com/user-attachments/assets/8a921498-973e-4e32-893b-806822cc297e" />
+</details>
+
+
+<details>
+<summary>PROBLEME PING GOOGLE</summary>
 <img width="911" height="689" alt="image" src="https://github.com/user-attachments/assets/a358b550-c553-4841-bb2f-2a0793ced89a" />
 
 <img width="912" height="686" alt="image" src="https://github.com/user-attachments/assets/4894c745-317e-4ef2-b6a2-87c304208481" />
@@ -187,13 +184,28 @@ le probleme actuel est que le serveur ne peut pas pinginternet, j'ai découvert 
 
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/252542b5-e7de-4916-ab3c-54810821445b" />
 
-ajouter les roles et features 
-<img width="913" height="689" alt="image" src="https://github.com/user-attachments/assets/7108356d-50a3-47ad-ba67-ae885d38c6f8" />
-
 <img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
+</details>
 
-<img width="700" height="501" alt="image" src="https://github.com/user-attachments/assets/bad6c5f7-e5e2-4588-a30a-e09224981520" />
-<img width="700" height="501" alt="image" src="https://github.com/user-attachments/assets/8a921498-973e-4e32-893b-806822cc297e" />
+### Schéma
+
+### Explications
+
+
+
+
+## Configurations des VMs
+
+# AD : mise en place et premières manips 
+
+
+# Brouillon
+## Intallation de machines windows 
+### configurations
+
+
+
+
 <img width="915" height="687" alt="image" src="https://github.com/user-attachments/assets/38d6d467-c2e9-4d9f-82cf-e856569cfeb7" />
 <img width="677" height="502" alt="image" src="https://github.com/user-attachments/assets/18b90f26-974a-4a3d-8791-e86e72fb7ee8" />
 <img width="679" height="500" alt="image" src="https://github.com/user-attachments/assets/87520a8b-fd8b-41b3-a317-54f74452af9c" />
