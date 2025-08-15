@@ -154,3 +154,5 @@ les tests passent
 ## Gestion de l’AD avec la console ADUC
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/1ca76b27-96bd-41d7-bc59-acfaf7a7f55f" />
 <img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/60d89437-8463-48fc-9688-c4f773f3ddb1" />
+<img width="674" height="475" alt="image" src="https://github.com/user-attachments/assets/053327b2-8f6c-4d97-bbc0-7ab4cd54475c" />
+<img width="672" height="474" alt="image" src="https://github.com/user-attachments/assets/4285fd3f-cf40-46d5-959f-cf8ccbe6d71c" />
