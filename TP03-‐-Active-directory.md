@@ -201,6 +201,13 @@ grâce au dhcp le client reçoit tout :
 <img width="911" height="682" alt="image" src="https://github.com/user-attachments/assets/fb61f5a4-e72c-4850-8865-7d1d561d628d" />
 
 ### Gestion de domaine
+<img width="915" height="687" alt="image" src="https://github.com/user-attachments/assets/84af9dd0-2072-4fc7-a2ee-1ad6c4efd5b8" />
+<img width="913" height="687" alt="image" src="https://github.com/user-attachments/assets/d4f545a0-9579-431e-862e-c97ea1962af0" />
+<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/bc0d63ba-09cf-482a-a8e3-9125eaef5445" />
+<img width="740" height="505" alt="image" src="https://github.com/user-attachments/assets/98ee7562-ad6d-48b4-8e7b-46e45bb28e41" />
+<img width="743" height="518" alt="image" src="https://github.com/user-attachments/assets/f68f283c-2f69-4249-aea3-b15f2c09e92c" />
+<img width="613" height="570" alt="image" src="https://github.com/user-attachments/assets/715d8feb-b384-4a41-9fd8-5a25ce12ad77" />
+<img width="743" height="505" alt="image" src="https://github.com/user-attachments/assets/1f1b22f1-ed0d-4084-942d-4fd879a4832d" />
 
 
 
