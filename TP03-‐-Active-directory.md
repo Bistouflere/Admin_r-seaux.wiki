@@ -132,4 +132,5 @@ le probleme actuel est que le serveur ne peut pas pinginternet, j'ai découvert 
 ajouter les roles et features 
 <img width="913" height="689" alt="image" src="https://github.com/user-attachments/assets/7108356d-50a3-47ad-ba67-ae885d38c6f8" />
 
+<img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
 
