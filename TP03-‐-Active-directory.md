@@ -124,3 +124,9 @@ le probleme actuel est que le serveur ne peut pas pinginternet, j'ai découvert 
 
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/61bf8b71-6acc-43a1-98f6-4e9783a127ba" />
 
+<img width="1026" height="820" alt="image" src="https://github.com/user-attachments/assets/5623e98d-3362-47db-a0f7-b9f5fee4dd3a" />
+
+
+<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/252542b5-e7de-4916-ab3c-54810821445b" />
+
+
