@@ -36,53 +36,76 @@ on choisi le Filesystem : XFS car il a de meilleures performances sur les gros f
 puis au niveau du datacenter on modifie pour choisir un stockage de type iso uniquement et un choisi nos 2 hypervieurs
 </details>
 
-- On clique sur notre directory et on y télécharge notre ISO 
+- On clique sur notre directory et on y télécharge notre ISO (`https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtiowin.iso`)
 
-iso windows server :
+<details>
+<summary>Images</summary>
+<img alt="image" src="https://github.com/user-attachments/assets/3ea25599-ff59-4be5-a6e6-4dba46f34781" />
+Note : on a aussi téléchargé une ISO de drivers qui nous sera utile plus tard
+</details>
+
 
 
 ## Installations des VMs Windows Server
-Pour gérer notre active directory on aura besoin d'une VM Windows server qui fera office de domain controller et hébergera des services comme AD, DHCP, DNS. Nous aurons aussi un client, pour plus de simplicité il utilisera la même ISO que le server. Voici les manips à faire pour installer une VM Windows server :
+Pour gérer notre active directory on aura besoin d'une VM Windows server qui fera office de domain controller et hébergera des services comme AD, DHCP, DNS. Nous aurons aussi un client, pour plus de simplicité il utilisera la même ISO que le server. Voici les manips à faire pour installer les VMs Windows server :
+
+- On clique sur `Create VM` et on choisi notre image ISO
 
 <details>
 <summary>Images</summary>
-
-</details>
-
-- On télécharger l'ISO d'une VM Windows dans notre directory, par exemple : `https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtiowin.iso`
-
-<details>
-<summary>Images</summary>
-<img alt="image" src="https://github.com/user-attachments/assets/d01cab9e-a461-4548-836f-10ffc6e69cfb" />
-
-
-
-<img alt="image" src="https://github.com/user-attachments/assets/3ea25599-ff59-4be5-a6e6-4dba46f34781" />
 <img alt="image" src="https://github.com/user-attachments/assets/b1eefea4-8286-4ef2-85af-ea79dcd8a9a9" />
-<img alt="image" src="https://github.com/user-attachments/assets/8a2ee9a5-13b9-425b-8950-05b4625d35b6" />
+</details>
+
+- Puis on choisi son réseau. Dans notre cas on aura une VM qui jouera le rôle de `server` dans le vlan 421 et une autre qui jouera le rôle de `client` dans le vlan 422.
+
+<details>
+<summary>Images</summary>
+Voici un example, erratum sur le screenshot : son nom devrait être `server`
+<img alt="image" src="https://github.com/user-attachments/assets/7c6cbae5-f44d-496f-875b-d44ec51ed605" />
+</details>
+
+- On choisi ses espaces de stockages 
+
+<details>
+<summary>Images</summary>
+<img alt="image" src="https://github.com/user-attachments/assets/a1bd6fcf-85f2-49ef-b466-cc2dbe067683" />
+</details>
+
+- On peut lui allouer plus d'epace disque car elle demande beaucoup de place
+
+<details>
+<summary>Images</summary>
 <img alt="image" src="https://github.com/user-attachments/assets/6f8c3b01-9ad1-4df5-be98-0adee25afe41" />
-<img alt="image" src="https://github.com/user-attachments/assets/6f9e6b58-b29b-472c-94dc-4fb284a86394" />
-<img alt="image" src="https://github.com/user-attachments/assets/6ebce710-60fc-4856-81ac-bcf169d9ede2" />
-<img alt="image" src="https://github.com/user-attachments/assets/3859bac8-ad8d-48d5-95af-50658d9249f9" />
+</details>
+
+- En fonction de l'utilité de notre VM on peut allouer plus de ressources. Dans notre cas étant donné le relativements faibles ressources de notre hyperviseur, nous avons décidé de séparrer les VMs stratégiquement entre nos 2 hyperviseurs pour optimiser les ressources.
+
+| Hyperviseur | Machine                          | Rôle / Services         | Mémoire (Mo) | Processeurs |
+|-------------|----------------------------------|-------------------------|--------------|-------------|
+| 1           | **Server**                       | AD, DHCP, DNS, ...      | 4096         | 3           |
+| 2           | **Client**                       | -                       | 2048         | 2           |
+| 2           | **Linux**                        | Routage                 | 2048         | 2           |
+
+- Pour booter la VM, si vous avez des problèmes dépliez ce menu pour voir comment faire :
+
+<details>
+<summary>Boot</summary>
+Voici tout ce que vous pouvez faire pour que ça puisse booter : 
+<br>
+- Modifier l'ordre de bootage : dans les paramètres de la VM, dans `option > boot order`, mettre l'ISO Win Server tout en haut et potentiellement décocher le reste 
+
 <img alt="image" src="https://github.com/user-attachments/assets/66e75889-1726-40a1-ac3b-15a817d544aa" />
-<img alt="image" src="https://github.com/user-attachments/assets/20ccf941-b9a8-4e11-9719-a576a0793399" />
-<img alt="image" src="https://github.com/user-attachments/assets/3ab601ea-09a6-4d71-b2e2-87132b9b15db" />
+
+- Dans `hardware` > `bios` : changer le bios pour `SeaBIOS` 
+
+<img width="1647" height="540" alt="image" src="https://github.com/user-attachments/assets/e72e29a4-07d4-46d4-b568-f1c2095b0f65" />
+
+- Si la VM crash au démarrage, ça peut être parce que elle prends trop de ressource, alors l'hyperviseur la coupe pour libérer des ressource. Il faut alors lui allouer moins de ressources ou lui en mettre plus à disposition (libérer l'hyperviseur ou l'upgrader si possible).
 </details>
 
 
-<img alt="image" src="https://github.com/user-attachments/assets/7c6cbae5-f44d-496f-875b-d44ec51ed605" />
-<img alt="image" src="https://github.com/user-attachments/assets/e8da5e6d-2a38-4d58-b52f-58f2260e543a" />
-<img alt="image" src="https://github.com/user-attachments/assets/a1bd6fcf-85f2-49ef-b466-cc2dbe067683" />
-<img alt="image" src="https://github.com/user-attachments/assets/7a28570e-53ce-4427-8be1-14f3b8c53b41" />
-<img alt="image" src="https://github.com/user-attachments/assets/6493b306-0a40-48bd-905b-73b74db024c0" />
-résumé :
-<img alt="image" src="https://github.com/user-attachments/assets/d046eb86-996c-4e10-adaf-1f5994d88a77" />
-
-<img alt="image" src="https://github.com/user-attachments/assets/ac3a0bac-b627-49a4-90c6-e07e8a5deac0" />
 
 
-
-- probleme : quand la VM windows démarrait elle crashait intantanément après le boot. Enfaite c'était parce que j'avais mis trop de mémoire (8192) et que l'hyperviseur n'avait plus de ressources.
 
 <img alt="image" src="https://github.com/user-attachments/assets/82318fff-8b14-4ee2-8c5a-7f9747b0de64" />
 
