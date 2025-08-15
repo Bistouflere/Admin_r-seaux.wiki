@@ -1,7 +1,15 @@
 # Objectif
 Nous allons mettre en place un active directory sur nos hyperviseurs.
 
-# Mise en place 
+# Configuration de notre réseau 
+## Modification stockage
+## Installations de VMs Windows Server
+## Configurations des VMs
+
+# AD : mise en place et premières manips 
+
+
+
 
 # Brouillon
 ## Intallation de machines windows 
