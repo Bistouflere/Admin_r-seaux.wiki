@@ -146,3 +146,7 @@ on vérifie l'installation avec la commande `dcdiag`
 <img width="873" height="622" alt="image" src="https://github.com/user-attachments/assets/4bf9a477-1b8d-4ba9-a0fe-c55b27426516" />
 
 et avec la commande `dcdiag /test:DNS` 
+
+<img width="873" height="619" alt="image" src="https://github.com/user-attachments/assets/9b8097b6-0c7d-4ad5-8c4b-43dc78d6b6fd" />
+
+les tests passent
