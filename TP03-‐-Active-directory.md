@@ -183,9 +183,10 @@ on retourne sur le client windows mais pour que le client puisse reçevoir son i
 `nano /etc/default/dhcp-helper`
 
 <img width="1097" height="812" alt="image" src="https://github.com/user-attachments/assets/2e041201-ddb9-41cb-9ac1-1bc299bf4528" />
+<img width="977" height="246" alt="image" src="https://github.com/user-attachments/assets/da8de646-b63e-49e8-874e-903f6a2882f9" />
 
-
-on peut voir qu'il a bien reçu son ip
+on vérifie que le client a bien reçu son ip
+<img width="874" height="429" alt="image" src="https://github.com/user-attachments/assets/64f0de5f-a4d7-4e45-af5e-717323c5fbe2" />
 
 <img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/74f9a456-3e64-42e7-92c5-408dad7b9a14" />
 
