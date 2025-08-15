@@ -166,5 +166,6 @@ on aimerait tout d'abords que le client puisse joindre le server et aussi qu'il 
 
 <img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/b315ff01-d230-41a2-a5df-991edcbd5d8e" />
 <img width="913" height="686" alt="image" src="https://github.com/user-attachments/assets/fb152cc8-87b0-4f8b-99f8-58b72ab5aae6" />
+<img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/2337a354-8db7-437d-bffb-d8dbd06d6fce" />
 
 
