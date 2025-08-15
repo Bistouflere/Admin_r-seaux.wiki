@@ -174,4 +174,10 @@ on aimerait tout d'abords que le client puisse joindre le server et aussi qu'il 
 faire la même chose pour l'autre vlan
 <img width="527" height="364" alt="image" src="https://github.com/user-attachments/assets/1ca11e8d-4e16-4703-b421-e73cba21d264" />
 
+puis 
+
+on retourne sur le client windows et on peut voir qu'il a bien reçu son ip
+
+<img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/74f9a456-3e64-42e7-92c5-408dad7b9a14" />
+
 
