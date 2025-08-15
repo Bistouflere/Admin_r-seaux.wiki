@@ -3,49 +3,45 @@ Nous allons mettre en place un active directory sur nos hyperviseurs.
 
 # Configuration de notre réseau 
 ## Modification stockage
-## Installations de VMs Windows Server
-## Configurations des VMs
+Nous n'auront plus besoin que de la VM linux qui se charge de router donc nous pouvons supprimer les 2 autres VMs. Ensuite il nous faut un stokage qui pourra accueillir des ISO relativement volumineuses. Pour ça on commence par vider l'ancien stockage : 
 
-# AD : mise en place et premières manips 
+- On supprime le stockage VMs dans l'espace ZFS
 
-
-
-
-# Brouillon
-## Intallation de machines windows 
-### modification de l'espace stockage 
-<img width="1355" height="649" alt="image" src="https://github.com/user-attachments/assets/45000bb3-acfa-41a2-82cf-707f5a258884" />
-on vide puis on supprime les 2 ZFS
-<img alt="image" src="https://github.com/user-attachments/assets/e0d6e8bb-3453-4344-bba7-cd225010937b" />
-<img alt="image" src="https://github.com/user-attachments/assets/130580ae-d5db-4b7c-b81d-387c6f24b1dc" />
-<img alt="image" src="https://github.com/user-attachments/assets/3d249d1d-eba9-46f3-9d4d-1d3aee6f1333" />
-
-les stockages sont utilisés, il faut d'abords supprimer le stockage VMs
-
+<details>
+<summary>Images</summary>
 <img alt="image" src="https://github.com/user-attachments/assets/083262ee-59b7-4c75-b3f2-02d1e51b92d5" />
 <img alt="image" src="https://github.com/user-attachments/assets/d46bd795-9c55-43af-b679-5a87e6b1c152" />
+</details>
 
-ensuite on wipe les disks
+- Puis on vide les Disks `/dev/vdb` et `/dev/vdc`
 
+<details>
+<summary>Images</summary>
+<img alt="image" src="https://github.com/user-attachments/assets/e0d6e8bb-3453-4344-bba7-cd225010937b" />
+<img alt="image" src="https://github.com/user-attachments/assets/130580ae-d5db-4b7c-b81d-387c6f24b1dc" />
 <img alt="image" src="https://github.com/user-attachments/assets/22674670-6ead-4bd6-a28d-781e7ba1efd7" />
+</details>
 
-on a plus de ZFS
+- On créer un nouveau Disk `directory` qui accueillera nos ISOs
 
-<img alt="image" src="https://github.com/user-attachments/assets/747fcf9a-7d50-4379-9483-cc1690ed4e67" />
-
-creer un disk directory
-
+<details>
+<summary>Images</summary>
 <img alt="image" src="https://github.com/user-attachments/assets/84747e68-78ea-408f-af54-c512b8cb5f37" />
 <img alt="image" src="https://github.com/user-attachments/assets/502a2407-a8c4-48e1-9e88-f58a36be8dfc" />
 
-on choisi le Filesystem : XFS car il a de meilleures performances sur le gros fichiers comme les images iso
+on choisi le Filesystem : XFS car il a de meilleures performances sur les gros fichiers comme les images iso
 
 <img alt="image" src="https://github.com/user-attachments/assets/cbeb85e6-e237-4e01-a11d-3129edb8cfea" />
 
 puis au niveau du datacenter on modifie pour choisir un stockage de type iso uniquement et un choisi nos 2 hypervieurs
+</details>
 
+## Installations des VMs Windows Server
+Pour gérer notre active directory on aura besoin d'une VM Windows server qui fera office de domain controller et hébergera des services comme AD, DHCP, DNS. Nous aurons aussi un client, pour plus de simplicité il utilisera la même ISO que le server. Voici les manips à faire pour installer une VM Windows server.
 
-### créations de VMs windows
+<details>
+<summary>Images</summary>
+</details>
 Tout d'abord on télécharge l'ISO d'une VM windows, par exemple : `https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtiowin.iso`
 <img alt="image" src="https://github.com/user-attachments/assets/d01cab9e-a461-4548-836f-10ffc6e69cfb" />
 
@@ -90,6 +86,20 @@ voici les configs finales :
 ajouter les drivers : 
 <img alt="image" src="https://github.com/user-attachments/assets/01f45519-5d53-43d5-8a80-a450b4d385cf" />
 <img alt="image" src="https://github.com/user-attachments/assets/6c5fa1e5-b95a-4909-a503-995bb27ceeaf" />
+
+
+
+
+
+## Configurations des VMs
+
+# AD : mise en place et premières manips 
+
+
+
+# Brouillon
+## Intallation de machines windows 
+### créations de VMs windows
 
 répartir les ressources :
 <html>
