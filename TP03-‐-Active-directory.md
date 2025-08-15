@@ -167,5 +167,11 @@ on aimerait tout d'abords que le client puisse joindre le server et aussi qu'il 
 <img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/b315ff01-d230-41a2-a5df-991edcbd5d8e" />
 <img width="913" height="686" alt="image" src="https://github.com/user-attachments/assets/fb152cc8-87b0-4f8b-99f8-58b72ab5aae6" />
 <img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/2337a354-8db7-437d-bffb-d8dbd06d6fce" />
+<img width="524" height="365" alt="image" src="https://github.com/user-attachments/assets/b968dfc5-af94-42f5-95db-eb2f0b3a9722" />
+<img width="461" height="381" alt="image" src="https://github.com/user-attachments/assets/592e314f-67b1-45da-ba2f-6eef29bf062a" />
+<img width="463" height="382" alt="image" src="https://github.com/user-attachments/assets/dc2f71ad-b006-4e86-8687-707fcda5255c" />
+<img width="461" height="380" alt="image" src="https://github.com/user-attachments/assets/c55f69eb-773c-4413-ae90-edd91230aba4" />
+faire la même chose pour l'autre vlan
+<img width="527" height="364" alt="image" src="https://github.com/user-attachments/assets/1ca11e8d-4e16-4703-b421-e73cba21d264" />
 
 
