@@ -229,6 +229,10 @@ sur le pc client on peut tenter de se connecter en RDP
 
 <img width="913" height="690" alt="image" src="https://github.com/user-attachments/assets/ed0ed994-c61b-4f74-a896-8a65c4a5701c" />
 
+et voila la connexion RDP fonctionne 
+
+<img width="1919" height="805" alt="image" src="https://github.com/user-attachments/assets/0d3aece6-9cef-4c16-afc1-80fd1f3d1177" />
+
 
 
 ### Questions 
