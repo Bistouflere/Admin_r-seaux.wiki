@@ -157,3 +157,5 @@ les tests passent
 <img width="674" height="475" alt="image" src="https://github.com/user-attachments/assets/053327b2-8f6c-4d97-bbc0-7ab4cd54475c" />
 <img width="672" height="474" alt="image" src="https://github.com/user-attachments/assets/4285fd3f-cf40-46d5-959f-cf8ccbe6d71c" />
 <img width="670" height="476" alt="image" src="https://github.com/user-attachments/assets/54effb0b-69fd-4fae-9ad8-d6db408fee2d" />
+<img width="914" height="690" alt="image" src="https://github.com/user-attachments/assets/2fd4adcd-4d36-4b12-9625-c8ad6817d853" />
+
