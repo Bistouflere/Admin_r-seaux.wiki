@@ -225,6 +225,9 @@ ensuite on peut tester RDP en l'activant d'abord son la machine server
 <img width="911" height="691" alt="image" src="https://github.com/user-attachments/assets/cf082da7-2997-4320-9127-065a0c6a3687" />
 <img width="907" height="686" alt="image" src="https://github.com/user-attachments/assets/6c60212f-f5ec-4c87-b25d-1d3bac91cc96" />
 
+sur le pc client on peut tenter de se connecter en RDP
+
+<img width="913" height="690" alt="image" src="https://github.com/user-attachments/assets/ed0ed994-c61b-4f74-a896-8a65c4a5701c" />
 
 
 
