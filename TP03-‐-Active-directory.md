@@ -137,5 +137,6 @@ ajouter les roles et features
 <img width="700" height="501" alt="image" src="https://github.com/user-attachments/assets/bad6c5f7-e5e2-4588-a30a-e09224981520" />
 <img width="700" height="501" alt="image" src="https://github.com/user-attachments/assets/8a921498-973e-4e32-893b-806822cc297e" />
 <img width="915" height="687" alt="image" src="https://github.com/user-attachments/assets/38d6d467-c2e9-4d9f-82cf-e856569cfeb7" />
+<img width="677" height="502" alt="image" src="https://github.com/user-attachments/assets/18b90f26-974a-4a3d-8791-e86e72fb7ee8" />
 
 
