@@ -193,3 +193,6 @@ on vérifie que le client a bien reçu son ip
 grâce au dhcp le client reçoit tout :
 <img width="913" height="686" alt="image" src="https://github.com/user-attachments/assets/a3479e60-310c-44c0-9a37-60eca4f18330" />
 
+<img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/55146d99-70e7-410d-bd43-86be692e46ec" />
+<img width="913" height="688" alt="image" src="https://github.com/user-attachments/assets/95b9b008-08e4-4296-9e52-fb1d3a7629ce" />
+<img width="700" height="681" alt="image" src="https://github.com/user-attachments/assets/0b0ef74f-4607-4b17-ab59-faae8a0a606e" />
