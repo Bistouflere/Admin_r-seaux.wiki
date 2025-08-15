@@ -161,3 +161,9 @@ les tests passent
 <img width="673" height="473" alt="image" src="https://github.com/user-attachments/assets/01601ec1-81c0-4e19-8e17-78c868737a76" />
 <img width="913" height="689" alt="image" src="https://github.com/user-attachments/assets/70cb26d6-01f6-4b74-83f7-175f815ed070" />
 
+### configuration du client 
+on aimerait tout d'abords que le client puisse joindre le server et aussi qu'il reçoive une ip grace au dhcp de notre DC1. On va donc configurer le dhcp de notre server
+
+<img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/b315ff01-d230-41a2-a5df-991edcbd5d8e" />
+
+
