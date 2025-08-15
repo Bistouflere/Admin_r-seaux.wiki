@@ -198,6 +198,7 @@ grâce au dhcp le client reçoit tout :
 <img width="700" height="681" alt="image" src="https://github.com/user-attachments/assets/0b0ef74f-4607-4b17-ab59-faae8a0a606e" />
 <img width="908" height="691" alt="image" src="https://github.com/user-attachments/assets/4f32a88e-ceda-4df3-a406-2c4574313da5" />
 <img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/7f3d42c4-0009-48d9-bc36-234d99250af0" />
+<img width="911" height="682" alt="image" src="https://github.com/user-attachments/assets/fb61f5a4-e72c-4850-8865-7d1d561d628d" />
 
 ### Gestion de domaine
 
