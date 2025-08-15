@@ -190,7 +190,6 @@ on vérifie que le client a bien reçu son ip
 
 <img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/74f9a456-3e64-42e7-92c5-408dad7b9a14" />
 
-il peut bien ping DC1 et google :
-<img width="913" height="691" alt="image" src="https://github.com/user-attachments/assets/e5d16f44-eccd-4987-b21a-7ddc92e1d1dc" />
-
+grâce au dhcp le client reçoit tout :
+<img width="913" height="686" alt="image" src="https://github.com/user-attachments/assets/a3479e60-310c-44c0-9a37-60eca4f18330" />
 
