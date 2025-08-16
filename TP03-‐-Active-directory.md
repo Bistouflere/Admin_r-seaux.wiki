@@ -456,25 +456,22 @@ Maintenant que notre GPO est prête, on peut l'assigner à notre OU `groupe` qui
 <details>
 <summary>Images</summary>
 <img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/ba3cd9cd-18a0-4bf4-b449-cd8c2534e0c1" />
-<img width="673" height="472" alt="image" src="https://github.com/user-attachments/assets/f113f22e-bdf3-44b9-83dc-06f0e153a625" />
 </details>
 
 - on va sur notre GPO et on ajoute une sécurité qui dis que notre GPO s'applique uniquement sur les users `etudiants` (on supprime `Authentificated Users` pour ne garde que nos étudiants) 
 
 <details>
 <summary>Images</summary>
-<img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/ba3cd9cd-18a0-4bf4-b449-cd8c2534e0c1" />
 <img width="673" height="472" alt="image" src="https://github.com/user-attachments/assets/f113f22e-bdf3-44b9-83dc-06f0e153a625" />
+<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/1a890852-20be-4b82-96a1-a65b81911f82" />
+<img width="670" height="475" alt="image" src="https://github.com/user-attachments/assets/037a77bf-ff38-45c3-a28e-e9263dab3b2b" />
 </details>
+
 
 # Brouillon
 ### Gestion de domaine
 
 
-
-
-<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/1a890852-20be-4b82-96a1-a65b81911f82" />
-<img width="670" height="475" alt="image" src="https://github.com/user-attachments/assets/037a77bf-ff38-45c3-a28e-e9263dab3b2b" />
 
 ensuite on peut tester RDP en l'activant d'abord son la machine server
 
