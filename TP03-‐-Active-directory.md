@@ -165,6 +165,7 @@ Puis redémarrer le serveur
 - Si tout se passe bien, une fenêtre demandera d'autoriser le PC d'être trouvables par les autres machines. Choisissez `Yes`. Si elle n'apparait pas il faut d'abord configurer proprement le routeur (linux) comme décris plus bas. Si ça ne marche toujours pas envisagez de changer le profile de connexion de public à privé grâce à `Set-NetConnectionProfile -InterfaceAlias "Ethernet" -NetworkCategory Private` et si il y a encore des problèmes envisagez d'activer la règle du Firewall : `(Echo Request - ICMPv4-In)`
 
 <img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
+<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/252542b5-e7de-4916-ab3c-54810821445b" />
 
 </details>
 
@@ -179,29 +180,6 @@ ajouter les roles et features
 </details>
 
 - Nous ne pouvons pas ping google c'est qu'il y a un problème de réseau, c'est enfaite normal car nous n'avons pas encore configuré certaines choses sur le linux. 
-
-<details>
-<summary>PROBLEME PING GOOGLE</summary>
-<img width="911" height="689" alt="image" src="https://github.com/user-attachments/assets/a358b550-c553-4841-bb2f-2a0793ced89a" />
-<img width="912" height="686" alt="image" src="https://github.com/user-attachments/assets/4894c745-317e-4ef2-b6a2-87c304208481" />
-<img width="908" height="690" alt="image" src="https://github.com/user-attachments/assets/167fbcb9-8701-45ee-be7e-e1b7c0fbdb56" />
-
-le probleme actuel est que le serveur ne peut pas ping internet, j'ai découvert qu'il faut faire de la nat avec le linux pour rediriger vers internet si besoin
-
-<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/61bf8b71-6acc-43a1-98f6-4e9783a127ba" />
-
-
-
-
-
-
-
-
-
-
-<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/252542b5-e7de-4916-ab3c-54810821445b" />
-
-</details>
 
 ***
 Pour que les clients reçoivent leurs IP depuis le DHCP de ce server, il faut configurer des pool d'adressages. Voici la procédure.
