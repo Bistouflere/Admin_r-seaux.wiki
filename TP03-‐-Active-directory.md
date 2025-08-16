@@ -510,6 +510,16 @@ Trois rôles sont spécifique aux domaines :
 
 
 ## Qu’est-ce qu’une GPO? A quoi ça sert?
+### C'est quoi ?
 
+Une GPO (Group Policy Object) est un ensemble de règles de configuration appliquées aux utilisateurs et/ou aux ordinateurs d’un domaine AD.
+
+### À quoi ça sert ?
+
+- Configurer automatiquement des paramètres systèmes (ex : fonds d’écran, politique de complexité de mots de passe, autoriser une connexion RDP).
+- Définir des règles de sécurité (ex : politique de complexité de mots de passe, verrouillage automatique après 10 min).
+- Déployer des logiciels ou scripts au démarrage/session.
+
+Les GPO permettent donc à l’administrateur d’uniformiser et sécuriser les postes clients sans passer machine par machine.
 
 ## Dans les User Groups, quelle est la différence entre un Security Group et un Distribution Group? Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?
