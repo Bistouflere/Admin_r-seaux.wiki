@@ -60,7 +60,7 @@ Pour gérer notre active directory on aura besoin d'une VM Windows server qui fe
 <img alt="image" src="https://github.com/user-attachments/assets/b1eefea4-8286-4ef2-85af-ea79dcd8a9a9" />
 </details>
 
-- Puis on choisi son réseau. Dans notre cas on aura une VM qui jouera le rôle de `server` dans le vlan 421 et une autre qui jouera le rôle de `client` dans le vlan 422.
+- Puis on choisi son réseau. Dans notre cas on aura une VM qui jouera le rôle de `server` dans le VLAN 421 et une autre qui jouera le rôle de `client` dans le VLAN 422.
 
 <details>
 <summary>Images</summary>
@@ -82,7 +82,7 @@ Voici un example, erratum sur le screenshot : son nom devrait être `server`
 <img alt="image" src="https://github.com/user-attachments/assets/6f8c3b01-9ad1-4df5-be98-0adee25afe41" />
 </details>
 
-- En fonction de l'utilité de notre VM on peut allouer plus de ressources. Dans notre cas étant donné le relativements faibles ressources de notre hyperviseur, nous avons décidé de séparrer les VMs stratégiquement entre nos 2 hyperviseurs pour optimiser les ressources.
+- En fonction de l'utilité de notre VM on peut allouer plus de ressources. Dans notre cas étant donné les relativements faibles ressources de notre hyperviseur, nous avons décidé de séparrer les VMs stratégiquement entre nos 2 hyperviseurs pour optimiser les ressources.
 
 | Hyperviseur | Machine                          | Rôle / Services         | Mémoire (Mo) | Processeurs |
 |-------------|----------------------------------|-------------------------|--------------|-------------|
@@ -94,15 +94,18 @@ Voici un example, erratum sur le screenshot : son nom devrait être `server`
 
 <details>
 <summary>Boot</summary>
+
 Voici tout ce que vous pouvez faire pour que ça puisse booter : 
+
 <br>
+
 - Modifier l'ordre de bootage : dans les paramètres de la VM, dans `option > boot order`, mettre l'ISO Win Server tout en haut et potentiellement décocher le reste 
 
 <img alt="image" src="https://github.com/user-attachments/assets/66e75889-1726-40a1-ac3b-15a817d544aa" />
 
 - Dans `hardware` > `bios` : changer le bios pour `SeaBIOS` 
 
-<img width="1647" height="540" alt="image" src="https://github.com/user-attachments/assets/e72e29a4-07d4-46d4-b568-f1c2095b0f65" />
+<img alt="image" src="https://github.com/user-attachments/assets/e72e29a4-07d4-46d4-b568-f1c2095b0f65" />
 
 - Si la VM crash au démarrage, ça peut être parce que elle prends trop de ressource, alors l'hyperviseur la coupe pour libérer des ressource. Il faut alors lui allouer moins de ressources ou lui en mettre plus à disposition (libérer l'hyperviseur ou l'upgrader si possible).
 </details>
@@ -133,7 +136,7 @@ Notre supernet est 10.42.0.0/16 nous avons décidé de le séparer dans un premi
 - le vlan 421 qui à pour réseau 10.42.1.0/24 et qui contiendra les serveurs (DNS, DHCP, AD) de notre réseaux
 - le vlan 422 qui à pour réseau 10.42.2.0/24 et qui contiendra les clients
 
-Notre routeur est une simple machine linux qui à l'ip forwarding d'activé et définis 2 interfaces en 10.42.1.254 et 10.42.2.254. En plus de ça il a une interface en 172.16.0.50 qui à pour gateway 172.16.0.1 ce qui nous permet d'avoir internet.
+Notre routeur est une simple machine linux qui à l'ip forwarding d'activé et définis 2 interfaces en 10.42.1.254 et 10.42.2.254. En plus de ça il a une interface en 172.16.0.50 qui à pour gateway 172.16.0.1 ce qui nous permet d'avoir internet. Il a une helper-address pour référencer le serveur DHCP et il a de la NAT pour gérer internet.
 
 ## Configuration du server
 ### Réseau
@@ -277,11 +280,11 @@ Dans le TP précédent nous avions testé le routage en mettant des IPs en 192.1
 
 <details>
 <summary>Images</summary>
-<img width="1645" height="730" alt="image" src="https://github.com/user-attachments/assets/f8469155-5bb2-4b0a-8595-cdc50bebc467" />
+<img alt="image" src="https://github.com/user-attachments/assets/f8469155-5bb2-4b0a-8595-cdc50bebc467" />
 Pour savoir comment changer les configs, se référer au TP01.
 </details>
 
-- Etant donnée que notre DHCP sera le server 10.42.1.1, pour que les appareils du réseau puisse savoir ou chercher leurs addresse depuis n'importe quel vlan, il faut configurer un DHCP helper address pour que le linux route vers le server DHCP. Sur linux on peut installer un helper address via `apt install dhcp-helper`
+- Etant donnée que notre DHCP sera le server 10.42.1.1, pour que les appareils du réseau puisse savoir où chercher leurs adresse depuis n'importe quel vlan, il faut configurer un DHCP helper adresse pour que le linux route vers le server DHCP. Sur linux on peut installer un helper-address via `apt install dhcp-helper`
 
 <details>
 <summary>Helper address config</summary>
