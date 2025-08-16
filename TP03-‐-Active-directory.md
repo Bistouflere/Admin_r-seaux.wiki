@@ -395,12 +395,14 @@ Maintenant qu'un utilisateur est créé dans l'OU du server, ou va essayer de s'
 <img width="911" height="682" alt="image" src="https://github.com/user-attachments/assets/fb61f5a4-e72c-4850-8865-7d1d561d628d" />
 </details>
 
+## Gestion de l’AD avec la console GPO (Group Policy Management)
+Nous allons configurer une politique (des règles) qui sera appliquée sur tous les élèves. Voici de quoi sera composée notre politique : activation des paramètres NTP, politique de complexité de mots de passe, autorisation de la connexion RDP 
+
+
 # Brouillon
 ## Intallation de machines windows 
 ### configurations
 
-
-## Gestion de l’AD avec la console ADUC
 
 ### Gestion de domaine
 <img width="915" height="687" alt="image" src="https://github.com/user-attachments/assets/84af9dd0-2072-4fc7-a2ee-1ad6c4efd5b8" />
