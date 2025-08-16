@@ -188,6 +188,39 @@ le probleme actuel est que le serveur ne peut pas pinginternet, j'ai découvert 
 <img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
 </details>
 
+***
+Nous allons maintenant configurer l'active directory pour pouvoir l'utiliser plus tard. 
+
+- Pour déployer et configurer le type de déploiement de l'AD on clique sur `Promote this server to a domain controller`
+
+<details>
+<summary>Image</summary>
+<img width="915" height="687" alt="image" src="https://github.com/user-attachments/assets/38d6d467-c2e9-4d9f-82cf-e856569cfeb7" />
+</details>
+
+- Etant donné qu'on a pas encore de forêt existante, on en créer une. On choisi le FQDN `stu42.lab`
+
+<details>
+<summary>Image</summary>
+<img width="677" height="502" alt="image" src="https://github.com/user-attachments/assets/18b90f26-974a-4a3d-8791-e86e72fb7ee8" />
+</details>
+
+
+<img width="679" height="500" alt="image" src="https://github.com/user-attachments/assets/87520a8b-fd8b-41b3-a317-54f74452af9c" />
+<img width="678" height="500" alt="image" src="https://github.com/user-attachments/assets/77710239-d935-45ec-8662-55bd359b46e4" />
+
+on vérifie l'installation avec la commande `dcdiag`
+
+<img width="873" height="622" alt="image" src="https://github.com/user-attachments/assets/4bf9a477-1b8d-4ba9-a0fe-c55b27426516" />
+
+et avec la commande `dcdiag /test:DNS` 
+
+<img width="873" height="619" alt="image" src="https://github.com/user-attachments/assets/9b8097b6-0c7d-4ad5-8c4b-43dc78d6b6fd" />
+
+les tests passent
+
+
+
 ### Configuration du linux (routage)
 Dans le TP précédent nous avions testé le routage en mettant des IPs en 192.168.0.0, mais maintenant nous allons changer ces IPs pour respecter notre supernet 10.42.0.0/16 comme expliqué sur le schéma. Voici les étapes de configurations.
 
@@ -216,13 +249,12 @@ Si les configs du server DHCP et du linux on bien été faites, notre client peu
 
 <details>
 <summary>Adresses reçues via DHCP</summary>
-- On peut vérifier que le client a bien reçu son ip grâce à la commande `ipconfig /all`
 
-<img width="913" height="686" alt="image" src="https://github.com/user-attachments/assets/a3479e60-310c-44c0-9a37-60eca4f18330" />
+- On peut vérifier que le client a bien reçu son IP grâce à la commande `ipconfig /all` et qu'il peut ping notre serveur.
 
-- Et on peut ping le serveur 
+<img width="914" height="690" alt="image" src="https://github.com/user-attachments/assets/0de84221-df7b-45c0-b7b8-0331bb7dd236" />
 
-<img width="874" height="429" alt="image" src="https://github.com/user-attachments/assets/64f0de5f-a4d7-4e45-af5e-717323c5fbe2" />
+Tout est bon.
 </details>
 
 
@@ -235,23 +267,6 @@ Si les configs du server DHCP et du linux on bien été faites, notre client peu
 ## Intallation de machines windows 
 ### configurations
 
-
-
-
-<img width="915" height="687" alt="image" src="https://github.com/user-attachments/assets/38d6d467-c2e9-4d9f-82cf-e856569cfeb7" />
-<img width="677" height="502" alt="image" src="https://github.com/user-attachments/assets/18b90f26-974a-4a3d-8791-e86e72fb7ee8" />
-<img width="679" height="500" alt="image" src="https://github.com/user-attachments/assets/87520a8b-fd8b-41b3-a317-54f74452af9c" />
-<img width="678" height="500" alt="image" src="https://github.com/user-attachments/assets/77710239-d935-45ec-8662-55bd359b46e4" />
-
-on vérifie l'installation avec la commande `dcdiag`
-
-<img width="873" height="622" alt="image" src="https://github.com/user-attachments/assets/4bf9a477-1b8d-4ba9-a0fe-c55b27426516" />
-
-et avec la commande `dcdiag /test:DNS` 
-
-<img width="873" height="619" alt="image" src="https://github.com/user-attachments/assets/9b8097b6-0c7d-4ad5-8c4b-43dc78d6b6fd" />
-
-les tests passent
 
 ## Gestion de l’AD avec la console ADUC
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/1ca76b27-96bd-41d7-bc59-acfaf7a7f55f" />
