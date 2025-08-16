@@ -37,12 +37,15 @@ on choisi le Filesystem : XFS car il a de meilleures performances sur les gros f
 puis au niveau du datacenter on modifie pour choisir un stockage de type iso uniquement et un choisi nos 2 hypervieurs
 </details>
 
-- On clique sur notre directory et on y télécharge notre ISO (`https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtiowin.iso`)
+- On clique sur notre directory et on y télécharge notre ISO (`https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x409&culture=en-us&country=US`) 
 
 <details>
 <summary>Images</summary>
+
 <img alt="image" src="https://github.com/user-attachments/assets/3ea25599-ff59-4be5-a6e6-4dba46f34781" />
-Note : on a aussi téléchargé une ISO de drivers qui nous sera utile plus tard
+
+Note : on a aussi téléchargé une ISO de drivers qui nous sera utile plus tard (`https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtiowin.iso`)
+
 </details>
 
 
