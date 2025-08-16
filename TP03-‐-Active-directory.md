@@ -516,10 +516,28 @@ Une GPO (Group Policy Object) est un ensemble de règles de configuration appliq
 
 ### À quoi ça sert ?
 
-- Configurer automatiquement des paramètres systèmes (ex : fonds d’écran, politique de complexité de mots de passe, autoriser une connexion RDP).
+- Configurer automatiquement des paramètres systèmes (ex : activer des paramètres NTP, autoriser une connexion RDP, fonds d’écran).
 - Définir des règles de sécurité (ex : politique de complexité de mots de passe, verrouillage automatique après 10 min).
 - Déployer des logiciels ou scripts au démarrage/session.
 
 Les GPO permettent donc à l’administrateur d’uniformiser et sécuriser les postes clients sans passer machine par machine.
 
 ## Dans les User Groups, quelle est la différence entre un Security Group et un Distribution Group? Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?
+
+### User Groups : Security Group vs Distribution Group
+
+Un Security Group sert à gérer les permissions et accès aux ressources (fichiers, dossiers, imprimantes, applications, etc.). Exemple : un groupe "étudiants" a l’accès en lecture seule au dossier "Examen".
+
+Distribution Group sert uniquement pour la messagerie (ex. via Exchange), il est utilisé pour envoyer un email à plusieurs utilisateurs en même temps. Il n'est pas utilisable pour attribuer des permissions sur des ressources.
+
+Donc la différence c'est qu'un Security Group s'occupe de gérer les permissions d'un groupe tandis qu'un Distribution Group s'occupe juste d'informer les membres d'un groupe.
+
+### Scopes d’un Security Group
+
+Il existe 3 scopes (portées) principales :
+
+- Domain Local : utilisé pour attribuer des permissions sur des ressources du domaine local uniquement. Exemple : donner accès à un dossier partagé dans le domaine.
+
+- Global : sert à regrouper des utilisateurs d’un même domaine, il peut être utilisé pour donner accès à des ressources dans n’importe quel domaine de la forêt.
+
+- Universal : sert à regrouper des utilisateurs, groupes ou ordinateurs de plusieurs domaines de la forêt AD. C'est très pratique dans de grands environnements multi-domaines.
