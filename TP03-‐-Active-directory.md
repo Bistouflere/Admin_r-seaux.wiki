@@ -388,6 +388,12 @@ Maintenant qu'un utilisateur est créé dans l'OU du server, ou va essayer de s'
 - ça fonctionne
 </details>
 
+- sur notre server dans `Computers` on retrouve notre machine (le client) qui s'y est connecté. On peut le déplacer dans le bon OU `odrinateurs` en faisant click droit dessu
+
+<details>
+<summary>Images</summary>
+<img width="911" height="682" alt="image" src="https://github.com/user-attachments/assets/fb61f5a4-e72c-4850-8865-7d1d561d628d" />
+</details>
 
 # Brouillon
 ## Intallation de machines windows 
@@ -395,14 +401,6 @@ Maintenant qu'un utilisateur est créé dans l'OU du server, ou va essayer de s'
 
 
 ## Gestion de l’AD avec la console ADUC
-
-### configuration du client 
-
-
-
-
-
-<img width="911" height="682" alt="image" src="https://github.com/user-attachments/assets/fb61f5a4-e72c-4850-8865-7d1d561d628d" />
 
 ### Gestion de domaine
 <img width="915" height="687" alt="image" src="https://github.com/user-attachments/assets/84af9dd0-2072-4fc7-a2ee-1ad6c4efd5b8" />
