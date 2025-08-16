@@ -181,16 +181,25 @@ ajouter les roles et features
 <img width="912" height="686" alt="image" src="https://github.com/user-attachments/assets/4894c745-317e-4ef2-b6a2-87c304208481" />
 <img width="908" height="690" alt="image" src="https://github.com/user-attachments/assets/167fbcb9-8701-45ee-be7e-e1b7c0fbdb56" />
 
-le probleme actuel est que le serveur ne peut pas pinginternet, j'ai découvert qu'il faut faire de la nat avec le linux pour rediriger vers internet si besoin
+le probleme actuel est que le serveur ne peut pas ping internet, j'ai découvert qu'il faut faire de la nat avec le linux pour rediriger vers internet si besoin
 
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/61bf8b71-6acc-43a1-98f6-4e9783a127ba" />
-<img width="1026" height="820" alt="image" src="https://github.com/user-attachments/assets/5623e98d-3362-47db-a0f7-b9f5fee4dd3a" />
+
+
+
+
+
+
+
+
+
+
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/252542b5-e7de-4916-ab3c-54810821445b" />
 <img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
 </details>
 
 ***
-Pour que les clients reçoivent leurs IP depuis le DHCP de ce server, il faut configurer des pool d'addressages. Voici la procédure.
+Pour que les clients reçoivent leurs IP depuis le DHCP de ce server, il faut configurer des pool d'adressages. Voici la procédure.
 
 - Tout d'abord on autorise le serveur DHCP 
 
@@ -275,6 +284,7 @@ Nous allons maintenant configurer l'active directory pour pouvoir l'utiliser plu
 
 
 ## Configuration du linux (routage)
+
 Dans le TP précédent nous avions testé le routage en mettant des IPs en 192.168.0.0, mais maintenant nous allons changer ces IPs pour respecter notre supernet 10.42.0.0/16 comme expliqué sur le schéma. Voici les étapes de configurations.
 
 - Modifier les IPs des interfaces
@@ -295,6 +305,15 @@ Pour savoir comment changer les configs, se référer au TP01.
 
 <img width="1097" height="812" alt="image" src="https://github.com/user-attachments/assets/2e041201-ddb9-41cb-9ac1-1bc299bf4528" />
 <img width="977" height="246" alt="image" src="https://github.com/user-attachments/assets/da8de646-b63e-49e8-874e-903f6a2882f9" />
+</details>
+
+- Aussi, étant donné que le routeur s'occupe de répandre internet, pour que les appareils du réseaux puisse y avoir accès à travers n'importe quel VLAN, il faut faire de la NAT. Pour ça on va installer iptables sur le linux avec `apt install iptables` puis on va ajouter des règles iptables pour nos 2 réseaux (10.42.1.0 et 10.42.2.0). 
+
+<details>
+<summary>Iptables</summary>
+
+<img width="1026" height="820" alt="image" src="https://github.com/user-attachments/assets/5623e98d-3362-47db-a0f7-b9f5fee4dd3a" />
+
 </details>
 
 
