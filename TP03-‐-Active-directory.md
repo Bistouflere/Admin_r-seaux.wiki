@@ -304,10 +304,31 @@ Voici comment ouvrir la console ADUC :
 </details>
 
 
+### Création d'un utilisateur et d'un groupe
+On va créer un utilisateur, un groupe et on va ajouter l'utilisateur au groupe.
 
+- création de l'utilisateur : click droit sur notre OU `utilisateurs` New Objet - user
 
+<details>
+<summary>Images</summary>
+<img width="672" height="474" alt="image" src="https://github.com/user-attachments/assets/4285fd3f-cf40-46d5-959f-cf8ccbe6d71c" />
+<img width="670" height="476" alt="image" src="https://github.com/user-attachments/assets/54effb0b-69fd-4fae-9ad8-d6db408fee2d" />
+</details>
 
+- création du groupe : click droit sur notre OU `groupes` New Objet - group
 
+<details>
+<summary>Images</summary>
+<img width="914" height="690" alt="image" src="https://github.com/user-attachments/assets/2fd4adcd-4d36-4b12-9625-c8ad6817d853" />
+</details>
+
+- ajout de l'utilisateur au groupe : click droit sur notre utilisateur dans l'OU `utilisateurs` puis Add to a group puis on indique le nom du groupe qu'on à créé dans `groupes`
+
+<details>
+<summary>Images</summary>
+<img width="673" height="473" alt="image" src="https://github.com/user-attachments/assets/01601ec1-81c0-4e19-8e17-78c868737a76" />
+<img width="913" height="689" alt="image" src="https://github.com/user-attachments/assets/70cb26d6-01f6-4b74-83f7-175f815ed070" />
+</details>
 
 
 
@@ -318,11 +339,9 @@ Voici comment ouvrir la console ADUC :
 
 ## Gestion de l’AD avec la console ADUC
 
-<img width="672" height="474" alt="image" src="https://github.com/user-attachments/assets/4285fd3f-cf40-46d5-959f-cf8ccbe6d71c" />
-<img width="670" height="476" alt="image" src="https://github.com/user-attachments/assets/54effb0b-69fd-4fae-9ad8-d6db408fee2d" />
-<img width="914" height="690" alt="image" src="https://github.com/user-attachments/assets/2fd4adcd-4d36-4b12-9625-c8ad6817d853" />
-<img width="673" height="473" alt="image" src="https://github.com/user-attachments/assets/01601ec1-81c0-4e19-8e17-78c868737a76" />
-<img width="913" height="689" alt="image" src="https://github.com/user-attachments/assets/70cb26d6-01f6-4b74-83f7-175f815ed070" />
+
+
+
 
 ### configuration du client 
 on aimerait tout d'abords que le client puisse joindre le server et aussi qu'il reçoive une ip grace au dhcp de notre DC1. On va donc configurer le dhcp de notre server
