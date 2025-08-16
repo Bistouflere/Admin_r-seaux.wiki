@@ -395,10 +395,10 @@ Maintenant qu'un utilisateur est créé dans l'OU du server, ou va essayer de s'
 <img width="911" height="682" alt="image" src="https://github.com/user-attachments/assets/fb61f5a4-e72c-4850-8865-7d1d561d628d" />
 </details>
 
-## Gestion de l’AD avec la console GPO (Group Policy Management)
+## Gestion de l’AD avec la console GPO (Group Policy Object)
 Nous allons configurer une politique (des règles) qui sera appliquée sur tous les élèves. Voici de quoi sera composée notre politique : activation des paramètres NTP, politique de complexité de mots de passe, autorisation de la connexion RDP.
 
-- Voici comment accéder à la console GPO
+- Voici comment accéder à la console GPM (management)
 
 <details>
 <summary>Images</summary>
@@ -448,16 +448,31 @@ Nous allons configurer une politique (des règles) qui sera appliquée sur tous 
 </details>
 
 
+### Ajout de la GPO à notre group
+Maintenant que notre GPO est prête, on peut l'assigner à notre OU `groupe` qui contient tout les utilisateurs élèves (pour le moment il n'y en a qu'un pour tester).
 
+- on retrouve notre `groupe` qui se situe dans `Forest > Domains > stu42.lab > groupe` click droit `Link an Existing GPO`. Puis on choisi la GPO qu'on à créé (`Etudiants policies`)
+
+<details>
+<summary>Images</summary>
+<img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/ba3cd9cd-18a0-4bf4-b449-cd8c2534e0c1" />
+<img width="673" height="472" alt="image" src="https://github.com/user-attachments/assets/f113f22e-bdf3-44b9-83dc-06f0e153a625" />
+</details>
+
+- on va sur notre GPO et on ajoute une sécurité qui dis que notre GPO s'applique uniquement sur les users `etudiants` (on supprime `Authentificated Users` pour ne garde que nos étudiants) 
+
+<details>
+<summary>Images</summary>
+<img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/ba3cd9cd-18a0-4bf4-b449-cd8c2534e0c1" />
+<img width="673" height="472" alt="image" src="https://github.com/user-attachments/assets/f113f22e-bdf3-44b9-83dc-06f0e153a625" />
+</details>
 
 # Brouillon
 ### Gestion de domaine
 
 
 
-<img width="673" height="473" alt="image" src="https://github.com/user-attachments/assets/4f6b56fe-e944-4349-ba82-4debfb329799" />
-<img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/ba3cd9cd-18a0-4bf4-b449-cd8c2534e0c1" />
-<img width="673" height="472" alt="image" src="https://github.com/user-attachments/assets/f113f22e-bdf3-44b9-83dc-06f0e153a625" />
+
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/1a890852-20be-4b82-96a1-a65b81911f82" />
 <img width="670" height="475" alt="image" src="https://github.com/user-attachments/assets/037a77bf-ff38-45c3-a28e-e9263dab3b2b" />
 
