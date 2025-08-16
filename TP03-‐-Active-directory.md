@@ -239,7 +239,7 @@ Nous allons maintenant configurer l'active directory pour pouvoir l'utiliser plu
 - Les tests passent
 
 
-### Configuration du linux (routage)
+## Configuration du linux (routage)
 Dans le TP précédent nous avions testé le routage en mettant des IPs en 192.168.0.0, mais maintenant nous allons changer ces IPs pour respecter notre supernet 10.42.0.0/16 comme expliqué sur le schéma. Voici les étapes de configurations.
 
 - Modifier les IPs des interfaces
@@ -262,7 +262,8 @@ Pour savoir comment changer les configs, se référer au TP01.
 <img width="977" height="246" alt="image" src="https://github.com/user-attachments/assets/da8de646-b63e-49e8-874e-903f6a2882f9" />
 </details>
 
-### Configuration du client
+
+## Configuration du client
 Si les configs du server DHCP et du linux on bien été faites, notre client peut donc bien reçevoir son IP (dans le bon vlan), sa gateway, son domaine et son DNS. 
 
 <details>
