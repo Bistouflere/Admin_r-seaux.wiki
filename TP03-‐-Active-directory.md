@@ -423,21 +423,27 @@ Nous allons configurer une politique (des règles) qui sera appliquée sur tous 
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/bc0d63ba-09cf-482a-a8e3-9125eaef5445" />
 </details>
 
-- Pour activer NTP on va dans `Policies` > `Administrative Templates` > `System` > `Windows Time Service` > click sur `Time Providers`
+- Pour activer NTP on va dans `Policies` > `Administrative Templates` > `System` > `Windows Time Service` > click sur `Time Providers` puis sur `Configure Windows NTP Client` et on l'active en cliquant sur `enable`.
 
 <details>
 <summary>Images</summary>
-<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/bc0d63ba-09cf-482a-a8e3-9125eaef5445" />
+<img width="743" height="518" alt="image" src="https://github.com/user-attachments/assets/f68f283c-2f69-4249-aea3-b15f2c09e92c" />
+<img width="613" height="570" alt="image" src="https://github.com/user-attachments/assets/715d8feb-b384-4a41-9fd8-5a25ce12ad77" />
 </details>
 
+- Pour activer la politique de complexité de mot de passe on va dans `Policies` > `Windows Settings` > `Security Settings` > click sur `Password Policy` puis sur `Password must meet complexity requirements` et on l'active en cliquant sur `Define this policy setting: enable`.
+
+<details>
+<summary>Images</summary>
+
+</details>
 
 # Brouillon
 ### Gestion de domaine
 
 
-<img width="740" height="505" alt="image" src="https://github.com/user-attachments/assets/98ee7562-ad6d-48b4-8e7b-46e45bb28e41" />
-<img width="743" height="518" alt="image" src="https://github.com/user-attachments/assets/f68f283c-2f69-4249-aea3-b15f2c09e92c" />
-<img width="613" height="570" alt="image" src="https://github.com/user-attachments/assets/715d8feb-b384-4a41-9fd8-5a25ce12ad77" />
+
+
 <img width="743" height="505" alt="image" src="https://github.com/user-attachments/assets/1f1b22f1-ed0d-4084-942d-4fd879a4832d" />
 <img width="745" height="502" alt="image" src="https://github.com/user-attachments/assets/28104cf9-d923-43a1-9a80-47ea43b0014e" />
 
