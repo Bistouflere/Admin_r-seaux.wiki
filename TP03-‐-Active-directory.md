@@ -279,7 +279,36 @@ Tout est bon.
 
 ## Configurations des VMs
 
+
 # AD : mise en place et premières manips 
+## Gestion de l’AD avec la console ADUC
+Nous allons gérer notre AD avec la console Active Directory Users and Computers (ADUC). 
+- Dans un premier temps on va créer des Organisation Units (OU)
+- Ensuite on va y créer notre premier User et notre premier Groupe 
+- Puis on va configurer le server AD au client et essayer de se connecter au user de l'AD depuis le client
+<br>
+Voici comment ouvrir la console ADUC :
+
+<details>
+<summary>Images</summary>
+<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/1ca76b27-96bd-41d7-bc59-acfaf7a7f55f" />
+</details>
+
+### Création des OU
+- Dans notre domaine on fait 3 OU de noms `utilisateurs`, `groupes` et `ordinateurs`. Pour ça voici les manips.
+
+<details>
+<summary>Images</summary>
+<img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/60d89437-8463-48fc-9688-c4f773f3ddb1" />
+<img width="674" height="475" alt="image" src="https://github.com/user-attachments/assets/053327b2-8f6c-4d97-bbc0-7ab4cd54475c" />
+</details>
+
+
+
+
+
+
+
 
 
 # Brouillon
@@ -288,9 +317,7 @@ Tout est bon.
 
 
 ## Gestion de l’AD avec la console ADUC
-<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/1ca76b27-96bd-41d7-bc59-acfaf7a7f55f" />
-<img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/60d89437-8463-48fc-9688-c4f773f3ddb1" />
-<img width="674" height="475" alt="image" src="https://github.com/user-attachments/assets/053327b2-8f6c-4d97-bbc0-7ab4cd54475c" />
+
 <img width="672" height="474" alt="image" src="https://github.com/user-attachments/assets/4285fd3f-cf40-46d5-959f-cf8ccbe6d71c" />
 <img width="670" height="476" alt="image" src="https://github.com/user-attachments/assets/54effb0b-69fd-4fae-9ad8-d6db408fee2d" />
 <img width="914" height="690" alt="image" src="https://github.com/user-attachments/assets/2fd4adcd-4d36-4b12-9625-c8ad6817d853" />
