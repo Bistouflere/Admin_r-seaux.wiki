@@ -158,9 +158,14 @@ Puis redémarrer le serveur
 <img width="914" height="690" alt="image" src="https://github.com/user-attachments/assets/a9e644eb-c0da-49d6-81d2-1fa7868172cd" />
 <img width="914" height="688" alt="image" src="https://github.com/user-attachments/assets/9645637d-f694-4f69-86d2-3572d671f85a" />
 
-Mettre l'IP du server, sa gateway, et son DNS.
+- Mettre l'IP du server, sa gateway, et son DNS.
 
 <img width="357" height="408" alt="image" src="https://github.com/user-attachments/assets/a5784db1-6c9e-4de4-bb6b-fa10f44d0121" />
+
+- Si tout se passe bien, une fenêtre demandera d'autoriser le PC d'être trouvables par les autres machines. Choisissez `Yes`. Si elle n'apparait pas il faut d'abord configurer proprement le routeur (linux) comme décris plus bas. Si ça ne marche toujours pas envisagez de changer le profile de connexion de public à privé grâce à `Set-NetConnectionProfile -InterfaceAlias "Ethernet" -NetworkCategory Private` et si il y a encore des problèmes envisagez d'activer la règle du Firewall : `(Echo Request - ICMPv4-In)`
+
+<img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
+
 </details>
 
 - Configurer les rôles et "features" que le serveur va tenir : Active Directory Domain Service, DNS, DHCP, File Sharing.
@@ -195,7 +200,7 @@ le probleme actuel est que le serveur ne peut pas ping internet, j'ai découvert
 
 
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/252542b5-e7de-4916-ab3c-54810821445b" />
-<img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
+
 </details>
 
 ***
