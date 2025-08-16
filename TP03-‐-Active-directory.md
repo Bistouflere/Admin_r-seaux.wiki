@@ -366,7 +366,7 @@ On va créer un utilisateur, un groupe et on va ajouter l'utilisateur au groupe.
 ### Connexion à l'utilisateur depuis le client
 Maintenant qu'un utilisateur est créé dans l'OU du server, ou va essayer de s'y connecter depuis le client. 
 
-- Pour commencer on modifier le nom du client et on le rend membre de notre domaine `stu42.lab`
+- On modifier le nom du client et on le rend membre de notre domaine `stu42.lab`
 
 <details>
 <summary>Images</summary>
@@ -378,6 +378,15 @@ Maintenant qu'un utilisateur est créé dans l'OU du server, ou va essayer de s'
 <img width="908" height="691" alt="image" src="https://github.com/user-attachments/assets/4f32a88e-ceda-4df3-a406-2c4574313da5" />
 </details>
 
+- Maintenant on peut redémarrer et tenter de s'y connecter sur l'écran de démarrage
+
+<details>
+<summary>Images</summary>
+- mettre les identifiants qu'on à choisi lors de la création de l'utilisateur
+<img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/7f3d42c4-0009-48d9-bc36-234d99250af0" />
+<img width="911" height="687" alt="image" src="https://github.com/user-attachments/assets/6e3356e5-ac41-4f6f-81b5-e783ddf6b59a" />
+- ça fonctionne
+</details>
 
 
 # Brouillon
@@ -392,7 +401,7 @@ Maintenant qu'un utilisateur est créé dans l'OU du server, ou va essayer de s'
 
 
 
-<img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/7f3d42c4-0009-48d9-bc36-234d99250af0" />
+
 <img width="911" height="682" alt="image" src="https://github.com/user-attachments/assets/fb61f5a4-e72c-4850-8865-7d1d561d628d" />
 
 ### Gestion de domaine
