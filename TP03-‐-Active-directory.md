@@ -189,6 +189,41 @@ le probleme actuel est que le serveur ne peut pas pinginternet, j'ai découvert 
 <img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
 </details>
 
+***
+Pour que les clients reçoivent leurs IP depuis le DHCP de ce server, il faut configurer des pool d'addressages. Voici la procédure.
+
+- Tout d'abord on autorise le serveur DHCP 
+
+<details>
+<summary>Images</summary>
+<img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/b315ff01-d230-41a2-a5df-991edcbd5d8e" />
+<img width="913" height="686" alt="image" src="https://github.com/user-attachments/assets/fb152cc8-87b0-4f8b-99f8-58b72ab5aae6" />
+</details>
+
+- Ensuite on ouvre les configs DHCP de notre domaine
+
+<details>
+<summary>Images</summary>
+<img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/2337a354-8db7-437d-bffb-d8dbd06d6fce" />
+</details>
+
+- Et on créer un nouveau `scope` ce qui correspond à un pool DHCP. On aura besoin d'un pool par VLAN, étant donné que pour le moment on a 2 VLAN, on va configurer les 2 scopes. Voici la config pour le premier scope (VLAN 421 - 10.42.1.0), les IP sont choisies en fonction de notre schéma d'adressage (voir plus haut).
+
+<details>
+<summary>Images config du scope</summary>
+<img width="524" height="365" alt="image" src="https://github.com/user-attachments/assets/b968dfc5-af94-42f5-95db-eb2f0b3a9722" />
+<img width="461" height="381" alt="image" src="https://github.com/user-attachments/assets/592e314f-67b1-45da-ba2f-6eef29bf062a" />
+<img width="463" height="382" alt="image" src="https://github.com/user-attachments/assets/dc2f71ad-b006-4e86-8687-707fcda5255c" />
+<img width="461" height="380" alt="image" src="https://github.com/user-attachments/assets/c55f69eb-773c-4413-ae90-edd91230aba4" />
+</details>
+
+- On fait la même chose pour le VLAN 422 (10.42.2.0) et notre DHCP est prêt.
+
+<details>
+<summary>Images</summary>
+<img width="527" height="364" alt="image" src="https://github.com/user-attachments/assets/1ca11e8d-4e16-4703-b421-e73cba21d264" />
+</details>
+
 
 ### Configuration de l'AD
 
@@ -346,15 +381,6 @@ On va créer un utilisateur, un groupe et on va ajouter l'utilisateur au groupe.
 ### configuration du client 
 on aimerait tout d'abords que le client puisse joindre le server et aussi qu'il reçoive une ip grace au dhcp de notre DC1. On va donc configurer le dhcp de notre server
 
-<img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/b315ff01-d230-41a2-a5df-991edcbd5d8e" />
-<img width="913" height="686" alt="image" src="https://github.com/user-attachments/assets/fb152cc8-87b0-4f8b-99f8-58b72ab5aae6" />
-<img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/2337a354-8db7-437d-bffb-d8dbd06d6fce" />
-<img width="524" height="365" alt="image" src="https://github.com/user-attachments/assets/b968dfc5-af94-42f5-95db-eb2f0b3a9722" />
-<img width="461" height="381" alt="image" src="https://github.com/user-attachments/assets/592e314f-67b1-45da-ba2f-6eef29bf062a" />
-<img width="463" height="382" alt="image" src="https://github.com/user-attachments/assets/dc2f71ad-b006-4e86-8687-707fcda5255c" />
-<img width="461" height="380" alt="image" src="https://github.com/user-attachments/assets/c55f69eb-773c-4413-ae90-edd91230aba4" />
-faire la même chose pour l'autre vlan
-<img width="527" height="364" alt="image" src="https://github.com/user-attachments/assets/1ca11e8d-4e16-4703-b421-e73cba21d264" />
 
 puis 
 
