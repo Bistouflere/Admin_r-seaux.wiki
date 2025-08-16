@@ -312,8 +312,6 @@ Tout est bon.
 </details>
 
 
-## Configurations des VMs
-
 
 # AD : mise en place et premières manips 
 ## Gestion de l’AD avec la console ADUC
@@ -365,6 +363,21 @@ On va créer un utilisateur, un groupe et on va ajouter l'utilisateur au groupe.
 <img width="913" height="689" alt="image" src="https://github.com/user-attachments/assets/70cb26d6-01f6-4b74-83f7-175f815ed070" />
 </details>
 
+### Connexion à l'utilisateur depuis le client
+Maintenant qu'un utilisateur est créé dans l'OU du server, ou va essayer de s'y connecter depuis le client. 
+
+- Pour commencer on modifier le nom du client et on le rend membre de notre domaine `stu42.lab`
+
+<details>
+<summary>Images</summary>
+<img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/55146d99-70e7-410d-bd43-86be692e46ec" />
+
+- mettre les identifiants qu'on à choisi lors de la création de l'utilisateur
+
+<img width="700" height="681" alt="image" src="https://github.com/user-attachments/assets/0b0ef74f-4607-4b17-ab59-faae8a0a606e" />
+<img width="908" height="691" alt="image" src="https://github.com/user-attachments/assets/4f32a88e-ceda-4df3-a406-2c4574313da5" />
+</details>
+
 
 
 # Brouillon
@@ -374,24 +387,11 @@ On va créer un utilisateur, un groupe et on va ajouter l'utilisateur au groupe.
 
 ## Gestion de l’AD avec la console ADUC
 
-
-
-
-
 ### configuration du client 
-on aimerait tout d'abords que le client puisse joindre le server et aussi qu'il reçoive une ip grace au dhcp de notre DC1. On va donc configurer le dhcp de notre server
-
-
-puis 
 
 
 
 
-
-<img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/55146d99-70e7-410d-bd43-86be692e46ec" />
-<img width="913" height="688" alt="image" src="https://github.com/user-attachments/assets/95b9b008-08e4-4296-9e52-fb1d3a7629ce" />
-<img width="700" height="681" alt="image" src="https://github.com/user-attachments/assets/0b0ef74f-4607-4b17-ab59-faae8a0a606e" />
-<img width="908" height="691" alt="image" src="https://github.com/user-attachments/assets/4f32a88e-ceda-4df3-a406-2c4574313da5" />
 <img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/7f3d42c4-0009-48d9-bc36-234d99250af0" />
 <img width="911" height="682" alt="image" src="https://github.com/user-attachments/assets/fb61f5a4-e72c-4850-8865-7d1d561d628d" />
 
