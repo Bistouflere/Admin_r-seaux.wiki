@@ -208,20 +208,35 @@ Nous allons maintenant configurer l'active directory pour pouvoir l'utiliser plu
 <img width="677" height="502" alt="image" src="https://github.com/user-attachments/assets/18b90f26-974a-4a3d-8791-e86e72fb7ee8" />
 </details>
 
+- On choisi le niveau fonctionnel le plus haut, on choisi un password qu'on garde de coté et on laisse le reste coché
 
+<details>
+<summary>Image</summary>
 <img width="679" height="500" alt="image" src="https://github.com/user-attachments/assets/87520a8b-fd8b-41b3-a317-54f74452af9c" />
+</details>
+
+- Le reste des configs peut être laissé par défaut, on installe le tout.
+
+<details>
+<summary>Image</summary>
 <img width="678" height="500" alt="image" src="https://github.com/user-attachments/assets/77710239-d935-45ec-8662-55bd359b46e4" />
+</details>
 
-on vérifie l'installation avec la commande `dcdiag`
+- On peut vérifier l'installation avec la commande `dcdiag`
 
+<details>
+<summary>Image</summary>
 <img width="873" height="622" alt="image" src="https://github.com/user-attachments/assets/4bf9a477-1b8d-4ba9-a0fe-c55b27426516" />
+</details>
 
-et avec la commande `dcdiag /test:DNS` 
+- Et avec la commande `dcdiag /test:DNS` 
 
+<details>
+<summary>Image</summary>
 <img width="873" height="619" alt="image" src="https://github.com/user-attachments/assets/9b8097b6-0c7d-4ad5-8c4b-43dc78d6b6fd" />
+</details>
 
-les tests passent
-
+- Les tests passent
 
 
 ### Configuration du linux (routage)
