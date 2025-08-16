@@ -493,19 +493,23 @@ La connexion fonctionne
 # Questions
 ## A quoi correspond l’acronyme “fsmo” dans le cadre de ce cours ? 
 Dans un domaine ou une forêt Active Directory, certaines tâches critiques ne peuvent pas être répliquées sur tous les Domain Controller (DC).
-Pour éviter des conflits, le rôle de maître d'opération (ancien terme - "rôle fsmo") est confiés au premier DC (rôle unique).
+Pour éviter des conflits, le rôle de maître d'opération (ancien terme - "rôle fsmo") est confiés à un seul DC à la fois (rôle unique).
 
 Il y a cinq rôles de maîtres d’opérations au total. Deux rôles sont uniques pour toute la forêt :
+
 - Schema Master → contrôle les modifications du schéma AD (ajout de nouveaux attributs, classes, etc.).
 - Domain Naming Master → gère l’ajout/suppression de domaines dans la forêt.
+
 <br>
+
 Trois rôles sont spécifique aux domaines :
+
 - RID Master → attribue des blocs d’identifiants (RID) aux DC pour générer des SID uniques.
 - PDC Emulator → émule un contrôleur principal (PDC) : gestion des mots de passe, synchronisation horaire, compatibilité avec anciens systèmes.
 - Infrastructure Master → met à jour les références d’objets entre domaines.
 
-brièvement le concept associé.
-2. Qu’est-ce qu’une GPO? A quoi ça sert?
-3. Dans les User Groups, quelle est la différence entre un Security Group et un
-Distribution Group? Quels sont les scopes possible d’un Security Group et à quoi
-correspond chaque scope?
+
+## Qu’est-ce qu’une GPO? A quoi ça sert?
+
+
+## Dans les User Groups, quelle est la différence entre un Security Group et un Distribution Group? Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?
