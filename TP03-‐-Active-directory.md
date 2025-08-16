@@ -467,20 +467,31 @@ Maintenant que notre GPO est prête, on peut l'assigner à notre OU `groupe` qui
 <img width="670" height="475" alt="image" src="https://github.com/user-attachments/assets/037a77bf-ff38-45c3-a28e-e9263dab3b2b" />
 </details>
 
+***
+Maintenant on va pouvoir tester si notre client qui est un `etudiant` dans le groupe étudiants bénéficie bien de notre politique. Pour ça on va tenter un connexion RDP vers le server.
+
+- Sur le server : activer remote desktop dans Settings > Remote Desktop
+
+<details>
+<summary>Images</summary>
+<img width="911" height="691" alt="image" src="https://github.com/user-attachments/assets/cf082da7-2997-4320-9127-065a0c6a3687" />
+<img width="907" height="686" alt="image" src="https://github.com/user-attachments/assets/6c60212f-f5ec-4c87-b25d-1d3bac91cc96" />
+Noter l'adresse de conexion.
+</details>
+
+- Sur le client : lancer une conexion RDP vers le server
+
+<details>
+<summary>Images</summary>
+<img width="913" height="690" alt="image" src="https://github.com/user-attachments/assets/ed0ed994-c61b-4f74-a896-8a65c4a5701c" />
+</details>
+
 
 # Brouillon
 ### Gestion de domaine
 
-
-
-ensuite on peut tester RDP en l'activant d'abord son la machine server
-
-<img width="911" height="691" alt="image" src="https://github.com/user-attachments/assets/cf082da7-2997-4320-9127-065a0c6a3687" />
-<img width="907" height="686" alt="image" src="https://github.com/user-attachments/assets/6c60212f-f5ec-4c87-b25d-1d3bac91cc96" />
-
 sur le pc client on peut tenter de se connecter en RDP
 
-<img width="913" height="690" alt="image" src="https://github.com/user-attachments/assets/ed0ed994-c61b-4f74-a896-8a65c4a5701c" />
 
 et voila la connexion RDP fonctionne 
 
