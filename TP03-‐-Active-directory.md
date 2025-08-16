@@ -1,5 +1,5 @@
 # Objectif
-Nous allons mettre en place un active directory sur nos hyperviseurs.
+Nous allons mettre en place un active directory sur nos hyperviseurs qui auro pour but de définir des règles sur un ensemble de machines qui seront dans un groupe `étudiants`.
 
 # Préparation des VMs
 ## Modification stockage
