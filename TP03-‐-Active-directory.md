@@ -123,6 +123,15 @@ Voici tout ce que vous pouvez faire pour que ça puisse booter :
 </details>
 
 ## Mise en réseau des VMs
+### Schéma
+<img> (wip)
+
+Notre supernet est 10.42.0.0/16 nous avons décidé de le séparer dans un premier temps en 2 vlan /24 : 
+- le vlan 421 qui à pour réseau 10.42.1.0/24 et qui contiendra les serveurs (DNS, DHCP, AD) de notre réseaux
+- le vlan 422 qui à pour réseau 10.42.2.0/24 et qui contiendra les clients
+
+Notre routeur est une simple machine linux qui à l'ip forwarding d'activé et définis 2 interfaces en 10.42.1.254 et 10.42.2.254. En plus de ça il a une interface en 172.16.0.50 qui à pour gateway 172.16.0.1 ce qui nous permet d'avoir internet.
+
 ### Configuration du server
 On va commencer par configurer le server car c'est lui qui fera DHCP et DNS. Voici les étapes.
 
@@ -202,15 +211,19 @@ Pour savoir comment changer les configs, se référer au TP01.
 <img width="977" height="246" alt="image" src="https://github.com/user-attachments/assets/da8de646-b63e-49e8-874e-903f6a2882f9" />
 </details>
 
+### Configuration du client
+Si les configs du server DHCP et du linux on bien été faites, notre client peut donc bien reçevoir son IP (dans le bon vlan), sa gateway, son domaine et son DNS. 
 
-### Schéma
+<details>
+<summary>Adresses reçues via DHCP</summary>
+- On peut vérifier que le client a bien reçu son ip grâce à la commande `ipconfig /all`
 
-### Explications
-Notre supernet est 10.42.0.0/16 nous avons décidé de le séparer dans un premier temps en 2 vlan /24 : 
-- le vlan 421 qui à pour réseau 10.42.1.0/24 et qui contiendra les serveurs (DNS, DHCP, AD) de notre réseaux
-- le vlan 422 qui à pour réseau 10.42.2.0/24 et qui contiendra les clients
+<img width="913" height="686" alt="image" src="https://github.com/user-attachments/assets/a3479e60-310c-44c0-9a37-60eca4f18330" />
 
-Notre routeur est une simple machine linux qui à l'ip forwarding d'activé et définis 2 interfaces en 10.42.1.254 et 10.42.2.254. En plus de ça il a une interface en 172.16.0.50 qui à pour gateway 172.16.0.1 ce qui nous permet d'avoir internet.
+- Et on peut ping le serveur 
+
+<img width="874" height="429" alt="image" src="https://github.com/user-attachments/assets/64f0de5f-a4d7-4e45-af5e-717323c5fbe2" />
+</details>
 
 
 ## Configurations des VMs
@@ -267,13 +280,7 @@ puis
 
 
 
-on vérifie que le client a bien reçu son ip
-<img width="874" height="429" alt="image" src="https://github.com/user-attachments/assets/64f0de5f-a4d7-4e45-af5e-717323c5fbe2" />
 
-<img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/74f9a456-3e64-42e7-92c5-408dad7b9a14" />
-
-grâce au dhcp le client reçoit tout :
-<img width="913" height="686" alt="image" src="https://github.com/user-attachments/assets/a3479e60-310c-44c0-9a37-60eca4f18330" />
 
 <img width="912" height="685" alt="image" src="https://github.com/user-attachments/assets/55146d99-70e7-410d-bd43-86be692e46ec" />
 <img width="913" height="688" alt="image" src="https://github.com/user-attachments/assets/95b9b008-08e4-4296-9e52-fb1d3a7629ce" />
