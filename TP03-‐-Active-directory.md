@@ -540,4 +540,4 @@ Il existe 3 scopes (portées) principales :
 
 - Global : sert à regrouper des utilisateurs d’un même domaine, il peut être utilisé pour donner accès à des ressources dans n’importe quel domaine de la forêt.
 
-- Universal : sert à regrouper des utilisateurs, groupes ou ordinateurs de plusieurs domaines de la forêt AD. C'est très pratique dans de grands environnements multi-domaines.
+- Universal : sert à regrouper des utilisateurs, groupes ou ordinateurs de plusieurs domaines de la forêt AD. C'est très pratique dans de grands environnements multi-domaines mais son utilisation entraîne plus de réplications car il dépend du Global Catalog.
