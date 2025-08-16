@@ -530,7 +530,7 @@ Un Security Group sert à gérer les permissions et accès aux ressources (fichi
 
 Distribution Group sert uniquement pour la messagerie (ex. via Exchange), il est utilisé pour envoyer un email à plusieurs utilisateurs en même temps. Il n'est pas utilisable pour attribuer des permissions sur des ressources.
 
-Donc la différence c'est qu'un Security Group s'occupe de gérer les permissions d'un groupe tandis qu'un Distribution Group s'occupe juste d'informer les membres d'un groupe.
+La différence principale est donc qu’un Security Group gère les droits d’accès, tandis qu’un Distribution Group sert uniquement à la communication.
 
 ### Scopes d’un Security Group
 
