@@ -159,39 +159,58 @@ Mettre l'IP du server, sa gateway, et son DNS.
 <summary>Configuration des rôles</summary>
 ajouter les roles et features 
 <img width="913" height="689" alt="image" src="https://github.com/user-attachments/assets/7108356d-50a3-47ad-ba67-ae885d38c6f8" />
-
-
-
 <img width="700" height="501" alt="image" src="https://github.com/user-attachments/assets/bad6c5f7-e5e2-4588-a30a-e09224981520" />
 <img width="700" height="501" alt="image" src="https://github.com/user-attachments/assets/8a921498-973e-4e32-893b-806822cc297e" />
 </details>
 
+- Nous ne pouvons pas ping google c'est qu'il y a un problème de réseau, c'est enfaite normal car nous n'avons pas encore configuré certaines choses sur le linux. 
 
 <details>
 <summary>PROBLEME PING GOOGLE</summary>
 <img width="911" height="689" alt="image" src="https://github.com/user-attachments/assets/a358b550-c553-4841-bb2f-2a0793ced89a" />
-
 <img width="912" height="686" alt="image" src="https://github.com/user-attachments/assets/4894c745-317e-4ef2-b6a2-87c304208481" />
-
 <img width="908" height="690" alt="image" src="https://github.com/user-attachments/assets/167fbcb9-8701-45ee-be7e-e1b7c0fbdb56" />
 
 le probleme actuel est que le serveur ne peut pas pinginternet, j'ai découvert qu'il faut faire de la nat avec le linux pour rediriger vers internet si besoin
 
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/61bf8b71-6acc-43a1-98f6-4e9783a127ba" />
-
 <img width="1026" height="820" alt="image" src="https://github.com/user-attachments/assets/5623e98d-3362-47db-a0f7-b9f5fee4dd3a" />
-
-
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/252542b5-e7de-4916-ab3c-54810821445b" />
-
 <img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
 </details>
+
+### Configuration du linux (routage)
+Dans le TP précédent nous avions testé le routage en mettant des IPs en 192.168.0.0, mais maintenant nous allons changer ces IPs pour respecter notre supernet 10.42.0.0/16 comme expliqué sur le schéma. Voici les étapes de configurations.
+
+- Modifier les IPs des interfaces
+
+<details>
+<summary>Images</summary>
+<img width="1645" height="730" alt="image" src="https://github.com/user-attachments/assets/f8469155-5bb2-4b0a-8595-cdc50bebc467" />
+Pour savoir comment changer les configs, se référer au TP01.
+</details>
+
+- Etant donnée que notre DHCP sera le server 10.42.1.1, pour que les appareils du réseau puisse savoir ou chercher leurs addresse depuis n'importe quel vlan, il faut configurer un DHCP helper address pour que le linux route vers le server DHCP. Sur linux on peut installer un helper address via `apt install dhcp-helper`
+
+<details>
+<summary>Helper address config</summary>
+<img width="364" height="58" alt="image" src="https://github.com/user-attachments/assets/917cb185-8c82-49c0-8b62-c8602988c9fe" />
+
+- Puis on ajoute l'IP du server DHCP ici `nano /etc/default/dhcp-helper`
+
+<img width="1097" height="812" alt="image" src="https://github.com/user-attachments/assets/2e041201-ddb9-41cb-9ac1-1bc299bf4528" />
+<img width="977" height="246" alt="image" src="https://github.com/user-attachments/assets/da8de646-b63e-49e8-874e-903f6a2882f9" />
+</details>
+
 
 ### Schéma
 
 ### Explications
+Notre supernet est 10.42.0.0/16 nous avons décidé de le séparer dans un premier temps en 2 vlan /24 : 
+- le vlan 421 qui à pour réseau 10.42.1.0/24 et qui contiendra les serveurs (DNS, DHCP, AD) de notre réseaux
+- le vlan 422 qui à pour réseau 10.42.2.0/24 et qui contiendra les clients
 
-
+Notre routeur est une simple machine linux qui à l'ip forwarding d'activé et définis 2 interfaces en 10.42.1.254 et 10.42.2.254. En plus de ça il a une interface en 172.16.0.50 qui à pour gateway 172.16.0.1 ce qui nous permet d'avoir internet.
 
 
 ## Configurations des VMs
@@ -246,14 +265,7 @@ faire la même chose pour l'autre vlan
 
 puis 
 
-on retourne sur le client windows mais pour que le client puisse reçevoir son ip, étant donné qu'il est sur un autre vlan que le DC1, il faut ajouter un helper address sur le linux pour rediriger vers le DC1
 
-<img width="364" height="58" alt="image" src="https://github.com/user-attachments/assets/917cb185-8c82-49c0-8b62-c8602988c9fe" />
-
-`nano /etc/default/dhcp-helper`
-
-<img width="1097" height="812" alt="image" src="https://github.com/user-attachments/assets/2e041201-ddb9-41cb-9ac1-1bc299bf4528" />
-<img width="977" height="246" alt="image" src="https://github.com/user-attachments/assets/da8de646-b63e-49e8-874e-903f6a2882f9" />
 
 on vérifie que le client a bien reçu son ip
 <img width="874" height="429" alt="image" src="https://github.com/user-attachments/assets/64f0de5f-a4d7-4e45-af5e-717323c5fbe2" />
