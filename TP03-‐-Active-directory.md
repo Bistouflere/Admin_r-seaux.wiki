@@ -130,7 +130,7 @@ Voici tout ce que vous pouvez faire pour que ça puisse booter :
 
 # Mise en réseau des VMs et configurations de l'AD et du domaine
 ## Schéma
-<img> (wip)
+<img width="610" height="851" alt="admin-schema drawio" src="https://github.com/user-attachments/assets/479edb7b-59d3-424a-85bb-aef49c9dc071" />
 
 Notre supernet est 10.42.0.0/16 nous avons décidé de le séparer dans un premier temps en 2 vlan /24 : 
 - le vlan 421 qui à pour réseau 10.42.1.0/24 et qui contiendra les serveurs (DNS, DHCP, AD) de notre réseaux
