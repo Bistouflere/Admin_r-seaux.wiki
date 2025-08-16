@@ -1,7 +1,7 @@
 # Objectif
 Nous allons mettre en place un active directory sur nos hyperviseurs.
 
-# Configuration de notre réseau 
+# Préparation des VMs
 ## Modification stockage
 
 Nous n'auront plus besoin que de la VM linux qui se charge de router donc nous pouvons supprimer les 2 autres VMs. Ensuite il nous faut un stokage qui pourra accueillir des ISO relativement volumineuses. Pour ça on commence par vider l'ancien stockage : 
@@ -44,7 +44,6 @@ puis au niveau du datacenter on modifie pour choisir un stockage de type iso uni
 <img alt="image" src="https://github.com/user-attachments/assets/3ea25599-ff59-4be5-a6e6-4dba46f34781" />
 Note : on a aussi téléchargé une ISO de drivers qui nous sera utile plus tard
 </details>
-
 
 
 ## Installations des VMs Windows Server
@@ -122,8 +121,9 @@ Voici tout ce que vous pouvez faire pour que ça puisse booter :
 <img alt="image" src="https://github.com/user-attachments/assets/6c5fa1e5-b95a-4909-a503-995bb27ceeaf" />
 </details>
 
-## Mise en réseau des VMs
-### Schéma
+
+# Mise en réseau des VMs et configurations de l'AD et du domaine
+## Schéma
 <img> (wip)
 
 Notre supernet est 10.42.0.0/16 nous avons décidé de le séparer dans un premier temps en 2 vlan /24 : 
@@ -132,7 +132,8 @@ Notre supernet est 10.42.0.0/16 nous avons décidé de le séparer dans un premi
 
 Notre routeur est une simple machine linux qui à l'ip forwarding d'activé et définis 2 interfaces en 10.42.1.254 et 10.42.2.254. En plus de ça il a une interface en 172.16.0.50 qui à pour gateway 172.16.0.1 ce qui nous permet d'avoir internet.
 
-### Configuration du server
+## Configuration du server
+### Réseau
 On va commencer par configurer le server car c'est lui qui fera DHCP et DNS. Voici les étapes.
 
 - Renommer le server en "DC1" car il sera notre Domain Controller
@@ -188,8 +189,10 @@ le probleme actuel est que le serveur ne peut pas pinginternet, j'ai découvert 
 <img width="910" height="687" alt="image" src="https://github.com/user-attachments/assets/c70c7c87-9329-4825-947e-ca4bce86c4c7" />
 </details>
 
-***
-Nous allons maintenant configurer l'active directory pour pouvoir l'utiliser plus tard. 
+
+### Configuration de l'AD
+
+Nous allons maintenant configurer l'active directory pour pouvoir l'utiliser plus tard. Voici les étapes.
 
 - Pour déployer et configurer le type de déploiement de l'AD on clique sur `Promote this server to a domain controller`
 
