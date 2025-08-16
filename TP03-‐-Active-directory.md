@@ -423,7 +423,7 @@ Nous allons configurer une politique (des règles) qui sera appliquée sur tous 
 <img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/bc0d63ba-09cf-482a-a8e3-9125eaef5445" />
 </details>
 
-- Pour activer NTP on va dans `Policies` > `Administrative Templates` > `System` > `Windows Time Service` > click sur `Time Providers` puis sur `Configure Windows NTP Client` et on l'active en cliquant sur `enable`.
+- Pour activer NTP on va dans `Policies > Administrative Templates > System > Windows Time Service` > click sur `Time Providers` puis sur `Configure Windows NTP Client` et on l'active en cliquant sur `enable`.
 
 <details>
 <summary>Images</summary>
@@ -431,7 +431,15 @@ Nous allons configurer une politique (des règles) qui sera appliquée sur tous 
 <img width="613" height="570" alt="image" src="https://github.com/user-attachments/assets/715d8feb-b384-4a41-9fd8-5a25ce12ad77" />
 </details>
 
-- Pour activer la politique de complexité de mot de passe on va dans `Policies` > `Windows Settings` > `Security Settings` > click sur `Password Policy` puis sur `Password must meet complexity requirements` et on l'active en cliquant sur `Define this policy setting: enable`.
+- Pour activer la politique de complexité de mot de passe on va dans `Policies > Windows Settings > Security Settings > click sur Password Policy` puis sur `Password must meet complexity requirements` et on l'active en cliquant sur `Define this policy setting: enable`.
+
+<details>
+<summary>Images</summary>
+<img width="743" height="505" alt="image" src="https://github.com/user-attachments/assets/1f1b22f1-ed0d-4084-942d-4fd879a4832d" />
+<img width="745" height="502" alt="image" src="https://github.com/user-attachments/assets/28104cf9-d923-43a1-9a80-47ea43b0014e" />
+</details>
+
+- Pour activer la connexion à bureau distante (RDP) on va dans `Policies > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections` on click sur `Allow users to connect remotely ...` puis `enable`
 
 <details>
 <summary>Images</summary>
@@ -444,10 +452,9 @@ Nous allons configurer une politique (des règles) qui sera appliquée sur tous 
 
 
 
-<img width="743" height="505" alt="image" src="https://github.com/user-attachments/assets/1f1b22f1-ed0d-4084-942d-4fd879a4832d" />
-<img width="745" height="502" alt="image" src="https://github.com/user-attachments/assets/28104cf9-d923-43a1-9a80-47ea43b0014e" />
 
-`Policies > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections`
+
+
 <img width="914" height="689" alt="image" src="https://github.com/user-attachments/assets/5436410b-9b3b-4175-82ef-bb5be3ed74ab" />
 <img width="913" height="695" alt="image" src="https://github.com/user-attachments/assets/d84d9c3e-0309-4d2c-abcb-981fb38aee9a" />
 
