@@ -308,3 +308,9 @@ edit
 
 <img width="293" height="59" alt="Screenshot_138" src="https://github.com/user-attachments/assets/405189fb-4acb-40c4-8a9e-409d387d63eb" />
 <img width="869" height="646" alt="Screenshot_139" src="https://github.com/user-attachments/assets/07c2b7fe-038e-4371-8d9f-a6d596158e92" />
+
+-créer une nouvelle tâche
+<img width="868" height="612" alt="Screenshot_140" src="https://github.com/user-attachments/assets/22f24c9f-e83e-4775-be09-d511676757df" />
+<img width="868" height="650" alt="Screenshot_141" src="https://github.com/user-attachments/assets/d99ab8e6-6e5c-4b74-b60e-23abc2d418a7" />
+<img width="864" height="649" alt="Screenshot_142" src="https://github.com/user-attachments/assets/9b9ccc3f-cd81-4caf-ac70-cd9d75d27da6" />
+<img width="867" height="651" alt="Screenshot_143" src="https://github.com/user-attachments/assets/5da229be-bb5d-467a-a5f5-eed096f989be" />
