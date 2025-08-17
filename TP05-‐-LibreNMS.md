@@ -4,7 +4,7 @@ Nous allons monitorer nos 2 machines Windows server grâce à LibreNMS. Pour fai
 # Installation et configuration de LibreNMS
 - Tout d'abord nous installons une nouvelle VM debian (voir TP1 pour cette étape).
 
-- Docker va nous permettre de lancer tout ce dont on a besoin d'un coup. Pour ce faire en commence par installer Docker :
+- Docker va nous permettre de lancer tout ce dont on a besoin d'un coup. Pour ce faire en commence par installer Docker 👍 
 
 ```
 apt-get update  
@@ -28,6 +28,8 @@ apt-get update
 
 - Puis dans `/opt/librenms/docker-master/examples/compose/compose.yml` on y colle cette config (attentions aux mots de passes)
 
+<details>
+<summary>Config</summary>
 
 ```
 version: "3.8"
@@ -177,9 +179,23 @@ services:
     restart: always
 ```
 
+</details>
+
+- Puis on lance le tout grâce à `docker compose up`
+
+<details>
+<summary>Config</summary>
 <img width="970" height="537" alt="image" src="https://github.com/user-attachments/assets/6d344018-74c1-457d-b479-18d0712e2b49" />
 <img width="965" height="541" alt="image" src="https://github.com/user-attachments/assets/d627a084-6c17-41e3-a272-23c2afcc7570" />
+</details>
+
+- Ensuite on se connecte à LibreNMS via `http://10.42.1.11:8000` et on finis l'installation 
+
+<details>
+<summary>Config</summary>
 <img width="1097" height="692" alt="image" src="https://github.com/user-attachments/assets/ab29e1ec-c4a2-4ded-afce-380365dce443" />
+</details>
+
 <img width="1099" height="689" alt="image" src="https://github.com/user-attachments/assets/792cdd3b-56f1-41aa-b768-a45aebb44cf8" />
 <img width="1101" height="686" alt="image" src="https://github.com/user-attachments/assets/d553cacd-d3ff-414e-9cc2-10fb60d4abee" />
 <img width="914" height="688" alt="image" src="https://github.com/user-attachments/assets/3ce700ee-0cef-4f9e-bdb6-6d719a1ee47e" />
