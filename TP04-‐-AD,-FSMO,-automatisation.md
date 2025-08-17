@@ -353,12 +353,23 @@ On va mettre en place un dossier partagé entre tout les users, seul HR pourra l
 <img width="734" height="548" alt="image" src="https://github.com/user-attachments/assets/73f97f90-4819-4fdd-b5fc-5e73b9d9484c" />
 </details>
 
-- 
+- On fait une nouvelle GPO
 
+<details>
+<summary>Images</summary>
 <img width="910" height="692" alt="image" src="https://github.com/user-attachments/assets/d77326ee-454b-420e-9165-195734caacf3" />
+</details>
+
+- Et on y mets un mapped drive 
+
+<details>
+<summary>Images</summary>
 <img width="705" height="508" alt="image" src="https://github.com/user-attachments/assets/7477854f-952e-49a3-a137-69118f91adbc" />
 <img width="700" height="511" alt="image" src="https://github.com/user-attachments/assets/0fa6ea5d-4505-4179-bbe2-0e4638d717c6" />
 <img width="707" height="515" alt="image" src="https://github.com/user-attachments/assets/9bfa69c8-154b-4c4a-bb6f-c65c7404da12" />
+</details>
+
+
 <img width="919" height="690" alt="image" src="https://github.com/user-attachments/assets/4e71d020-9263-442f-bd41-3853ba477d43" />
 <img width="918" height="690" alt="image" src="https://github.com/user-attachments/assets/f0baa1c1-95da-469a-8af9-a8dfe3b59645" />
 
