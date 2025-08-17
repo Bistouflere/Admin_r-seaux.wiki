@@ -444,14 +444,27 @@ foreach ($user in $users) {
 }
 ```
 
-
+<details>
+<summary>Images</summary>
 <img width="921" height="696" alt="image" src="https://github.com/user-attachments/assets/24f0b4de-8985-4e25-9e35-9df3c4cdcc63" />
 edit
 <img width="918" height="693" alt="image" src="https://github.com/user-attachments/assets/ab07526f-d84c-4f21-9513-a22395156c44" />
+</details>
+
+- Puis sur l'utilisateur HR on peut ajouter des données dans le fichier Excel 
+
+<details>
+<summary>Images</summary>
 <img width="776" height="602" alt="image" src="https://github.com/user-attachments/assets/7850a110-2afd-4233-b2db-5b43320d66ce" />
 <img width="918" height="689" alt="image" src="https://github.com/user-attachments/assets/d43b0397-51f3-4c16-9b02-559be0f6c22b" />
 <img width="880" height="503" alt="image" src="https://github.com/user-attachments/assets/421c7867-66c7-4f35-8394-892b748ea4dc" />
+</details>
 
+- Ensuite coté serveur on peut tester en exécutant les scripts puis voir si les users sont bien créés dans l'AD
+
+<details>
+<summary>Images</summary>
+</details>
 <img width="254" height="56" alt="Screenshot_136" src="https://github.com/user-attachments/assets/3dc50fbe-1e16-4a1a-b2e6-b7489e873de7" />
 <img width="864" height="610" alt="Screenshot_137" src="https://github.com/user-attachments/assets/f5694624-d634-40fc-aeb1-7ad039797d86" />
 
