@@ -296,5 +296,8 @@ et avec l'ancien MDP
 - faire les scripts
 <img width="920" height="690" alt="image" src="https://github.com/user-attachments/assets/3c7de970-84fa-437d-b47f-c775f6328157" />
 <img width="711" height="507" alt="image" src="https://github.com/user-attachments/assets/e5a671ae-26c6-4342-9aa7-de0dfb788b1e" />
+<img width="921" height="696" alt="image" src="https://github.com/user-attachments/assets/24f0b4de-8985-4e25-9e35-9df3c4cdcc63" />
+edit
+<img width="918" height="693" alt="image" src="https://github.com/user-attachments/assets/ab07526f-d84c-4f21-9513-a22395156c44" />
 
 
