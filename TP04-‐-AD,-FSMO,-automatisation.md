@@ -17,12 +17,9 @@ Pour réaliser nos tests, nous allons légèrement modifier notre infrastructure
 
 <img width="915" height="691" alt="image" src="https://github.com/user-attachments/assets/59134d21-73df-4dd4-b6af-161ec9b2d3c0" />
 
-- Puis redémarrer le serveur.
+Puis redémarrer le serveur.
 
 </details>
-
-
-Puis redémarrer le serveur.
 
 - Configurer l'heure
 
