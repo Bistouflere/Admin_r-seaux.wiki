@@ -332,15 +332,17 @@ Dans ce TP nous allons configurer un moyen pour les RH de rajouter/supprimer des
 
 </details>
 
-- Puis on y assigne un user (ici Timothy)
+- Puis on y assigne un user (pour l'exemple on a assigné Timothy)
+
+## File sharing
+On va mettre en place un dossier partagé entre tout les users, seul HR pourra le modifier.
+
+- On créer un dossier sur le disque sur serveur DC1 et on y mets nos fichiers Excel (qui seront remplis par le RH)
 
 <details>
 <summary>Images</summary>
 <img width="915" height="685" alt="image" src="https://github.com/user-attachments/assets/5620acb9-170a-4e71-a08f-11b7819cb0db" />
 </details>
-
-## File sharing
-- 
 
 <img width="695" height="514" alt="image" src="https://github.com/user-attachments/assets/77c520ae-e61a-4158-96cd-e11d891c12a3" />
 <img width="698" height="548" alt="image" src="https://github.com/user-attachments/assets/531fc90f-f159-4ddc-b490-9533d32c7175" />
