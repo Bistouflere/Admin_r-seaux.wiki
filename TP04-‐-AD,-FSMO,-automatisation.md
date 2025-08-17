@@ -36,12 +36,18 @@ Puis redémarrer le serveur.
 <details>
 <summary>Images</summary>
 
-
+<img width="916" height="688" alt="image" src="https://github.com/user-attachments/assets/2261bc0b-0e9c-45f5-8c84-b0a16b013f8d" />
 
 </details>
 
 
 - Le promouvoir en DC
+
+<details>
+<summary>Images</summary>
+
+
+</details>
 
 
 ## Schema Master
