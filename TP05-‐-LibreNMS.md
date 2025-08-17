@@ -4,7 +4,7 @@ Nous allons monitorer nos 2 machines Windows server grâce à LibreNMS. Pour fai
 # Installation et configuration de LibreNMS
 - Tout d'abord nous installons une nouvelle VM debian (voir TP1 pour cette étape).
 
-- Docker va nous permettre de lancer tout ce dont on a besoin d'un coup. Pour ce faire en commence par installer Docker 👍 
+- Docker va nous permettre de lancer tout ce dont on a besoin d'un coup. Pour ce faire en commence par installer Docker : 
 
 ```
 apt-get update  
