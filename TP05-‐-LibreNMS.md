@@ -214,6 +214,34 @@ Nous allons utiliser SNMP sur les machines Windows pour les lier à notre server
 <img width="914" height="688" alt="image" src="https://github.com/user-attachments/assets/3ce700ee-0cef-4f9e-bdb6-6d719a1ee47e" />
 </details>
 
+- Puis sur powershell on fait ces 2 commandes :
+
+<details>
+<summary>Commande 1</summary>
+
+```
+New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\SNMP\Parameters\ValidCommunities" -Name "public" -PropertyType DWORD -Value 4 -Force 1
+```
+
+</details>
+
+<details>
+<summary>Commande 2</summary>
+
+```
+New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\SNMP\Parameters\PermittedManagers" -Name "1" -PropertyType String -Value "10.42.1.11" -Force
+```
+
+</details>
+
+- Puis on fait `win + r` et on tape `services.msc` puis on cherche `SNMP Service` et `SNMP Trap` et on va dans properties puis on mets `automatic` puis on fait click droit restart sur les 2.
+
+<details>
+<summary>Images</summary>
+</details>
+
+
+
 <img width="909" height="687" alt="image" src="https://github.com/user-attachments/assets/031bd172-6c7e-4a9f-92a6-de1986e3d69a" />
 <img width="1089" height="676" alt="image" src="https://github.com/user-attachments/assets/bcbd7f01-f503-40d7-ae6a-d7a1030d722c" />
 <img width="1100" height="695" alt="image" src="https://github.com/user-attachments/assets/0c51f94e-668b-44c8-987b-aa21237bd1d9" />
