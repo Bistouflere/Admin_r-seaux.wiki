@@ -23,7 +23,23 @@ Puis redémarrer le serveur.
 
 - Configurer l'heure
 
+<details>
+<summary>Images</summary>
+
+<img width="912" height="690" alt="image" src="https://github.com/user-attachments/assets/743e2482-f833-4f97-86be-0a00bba5ca1e" />
+
+</details>
+
+
 - Lui mettre une IP statique (au lieu de DHCP)
+
+<details>
+<summary>Images</summary>
+
+
+
+</details>
+
 
 - Le promouvoir en DC
 
