@@ -42,13 +42,32 @@ Puis redémarrer le serveur.
 </details>
 
 
-- Le promouvoir en DC
+- Lui ajouter le rôle d'AD
 
 <details>
 <summary>Images</summary>
 
+<img width="915" height="689" alt="image" src="https://github.com/user-attachments/assets/5ff8ac7d-73e8-42db-b60b-d68a9f7f4894" />
 
 </details>
+
+
+- Le promouvoir en DC
+
+<details>
+<summary>Etapes</summary>
+
+- Cliquer sur promote 
+
+<img width="913" height="692" alt="image" src="https://github.com/user-attachments/assets/520eac66-7621-4cac-992e-7804eac2d75e" />
+
+- On choisi "Add a DC to a existing domain" car nous avons déjà créé notre forêt avec comme domaine stu42.lab et nous voulons avoir 2 DC dans ce même domaine.
+
+<img width="915" height="694" alt="image" src="https://github.com/user-attachments/assets/1204f204-6c36-4cdf-aec2-cef00e28eb05" />
+
+
+</details>
+
 
 
 ## Schema Master
