@@ -457,19 +457,25 @@ edit
 <summary>Images</summary>
 <img width="776" height="602" alt="image" src="https://github.com/user-attachments/assets/7850a110-2afd-4233-b2db-5b43320d66ce" />
 <img width="918" height="689" alt="image" src="https://github.com/user-attachments/assets/d43b0397-51f3-4c16-9b02-559be0f6c22b" />
-<img width="880" height="503" alt="image" src="https://github.com/user-attachments/assets/421c7867-66c7-4f35-8394-892b748ea4dc" />
 </details>
 
-- Ensuite coté serveur on peut tester en exécutant les scripts puis voir si les users sont bien créés dans l'AD
+- Ensuite coté serveur on peut tester en exécutant les scripts puis voir si les users sont bien créés dans l'AD puis supprimés
 
 <details>
 <summary>Images</summary>
-</details>
+
+- Ajouter
+
 <img width="254" height="56" alt="Screenshot_136" src="https://github.com/user-attachments/assets/3dc50fbe-1e16-4a1a-b2e6-b7489e873de7" />
 <img width="864" height="610" alt="Screenshot_137" src="https://github.com/user-attachments/assets/f5694624-d634-40fc-aeb1-7ad039797d86" />
 
+- Supprimer
+
 <img width="293" height="59" alt="Screenshot_138" src="https://github.com/user-attachments/assets/405189fb-4acb-40c4-8a9e-409d387d63eb" />
 <img width="869" height="646" alt="Screenshot_139" src="https://github.com/user-attachments/assets/07c2b7fe-038e-4371-8d9f-a6d596158e92" />
+
+</details>
+
 
 -créer une nouvelle tâche
 <img width="868" height="612" alt="Screenshot_140" src="https://github.com/user-attachments/assets/22f24c9f-e83e-4775-be09-d511676757df" />
