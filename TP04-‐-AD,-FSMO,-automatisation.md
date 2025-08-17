@@ -191,7 +191,16 @@ Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est �
 
 
 ## Domain Naming Master
+### Changer le rôle vers le DC2
 
+- Dans powershell executer ces commandes : `Import-Module ActiveDirectory`, `Move-ADDirectoryServerOperationMasterRole -Identity "DC1" -OperationMasterRole DomainNamingMaster`, `netdom query fsmo`
+
+<details>
+<summary>Images</summary>
+
+<img width="916" height="688" alt="image" src="https://github.com/user-attachments/assets/85edde5b-d3a4-45d0-9644-659476a975bc" />
+
+</details>
 
 ## RID Master
 ## PDC Emulator
