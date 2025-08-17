@@ -275,6 +275,7 @@ et avec l'ancien MDP
 <img width="734" height="548" alt="image" src="https://github.com/user-attachments/assets/73f97f90-4819-4fdd-b5fc-5e73b9d9484c" />
 <img width="910" height="692" alt="image" src="https://github.com/user-attachments/assets/d77326ee-454b-420e-9165-195734caacf3" />
 <img width="705" height="508" alt="image" src="https://github.com/user-attachments/assets/7477854f-952e-49a3-a137-69118f91adbc" />
+<img width="700" height="511" alt="image" src="https://github.com/user-attachments/assets/0fa6ea5d-4505-4179-bbe2-0e4638d717c6" />
 
 
 
