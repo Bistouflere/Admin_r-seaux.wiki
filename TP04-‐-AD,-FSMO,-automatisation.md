@@ -268,6 +268,8 @@ et avec l'ancien MDP
 
 # Partie 2 
 <img width="916" height="686" alt="image" src="https://github.com/user-attachments/assets/050f5dfc-5ef7-4e8d-9549-854bbe98b2c8" />
+<img width="919" height="686" alt="image" src="https://github.com/user-attachments/assets/eaabaaa5-ce3b-4226-bd2c-4c811d6d6b5b" />
+<img width="915" height="685" alt="image" src="https://github.com/user-attachments/assets/5620acb9-170a-4e71-a08f-11b7819cb0db" />
 
 
 
