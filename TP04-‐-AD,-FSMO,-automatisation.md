@@ -115,8 +115,15 @@ Et voilà nous somme maintenant prêt pour tester les 5 rôles.
 
 </details>
 
--
+- Dans la console, on change le DC actif pour DC2
+
+<details>
+<summary>Images</summary>
+
 <img width="675" height="465" alt="image" src="https://github.com/user-attachments/assets/f77fa06b-cb2b-41af-9ae3-7da42b70bfe0" />
+
+</details>
+
 <img width="669" height="464" alt="image" src="https://github.com/user-attachments/assets/aa5541e1-181d-42f0-a33e-b59c930ccc2b" />
 <img width="911" height="691" alt="image" src="https://github.com/user-attachments/assets/6ce3589f-dc17-46be-b63c-979016fb3118" />
 <img width="601" height="425" alt="image" src="https://github.com/user-attachments/assets/ba1c31c1-1e71-4ef3-8543-f9873d168c5f" />
