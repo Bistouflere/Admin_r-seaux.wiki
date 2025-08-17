@@ -261,3 +261,8 @@ et avec l'ancien MDP
 
 ## Infrastructure Master
 <img width="863" height="225" alt="image" src="https://github.com/user-attachments/assets/32c6309e-d23a-4e05-9670-0d1bef2c2232" />
+
+- Pour faire les test il nous faudrait créer on nouveau domaine et donc une nouvelle machine Windows mais nous ne le feront pas car un peu trop complexe pour ce que c'est. Mais si nous le faisions 
+
+
+
