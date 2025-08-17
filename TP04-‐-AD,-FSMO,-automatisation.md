@@ -81,7 +81,7 @@ Note : si problème, consulter la doc du TP03.
 
 </details>
 
-
+Et voilà nous somme maintenant prêt pour tester les 5 rôles.
 
 ## Schema Master
 ## Domain Naming Master
