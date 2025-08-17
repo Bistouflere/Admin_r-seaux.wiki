@@ -121,16 +121,30 @@ Et voilà nous somme maintenant prêt pour tester les 5 rôles.
 <summary>Images</summary>
 
 <img width="675" height="465" alt="image" src="https://github.com/user-attachments/assets/f77fa06b-cb2b-41af-9ae3-7da42b70bfe0" />
+<img width="669" height="464" alt="image" src="https://github.com/user-attachments/assets/aa5541e1-181d-42f0-a33e-b59c930ccc2b" />
 
 </details>
 
-<img width="669" height="464" alt="image" src="https://github.com/user-attachments/assets/aa5541e1-181d-42f0-a33e-b59c930ccc2b" />
+- Puis on ajoute le snap-in de la console du fsmo schema
+
+<details>
+<summary>Images</summary>
+
 <img width="911" height="691" alt="image" src="https://github.com/user-attachments/assets/6ce3589f-dc17-46be-b63c-979016fb3118" />
 <img width="601" height="425" alt="image" src="https://github.com/user-attachments/assets/ba1c31c1-1e71-4ef3-8543-f9873d168c5f" />
+
+</details>
+
+- Maintenant que nous avons accès à la console on fait click droit dessus pour changer de DC le Schema Master vers le DC2.
+
+<details>
+<summary>Images</summary>
+
 <img width="677" height="464" alt="image" src="https://github.com/user-attachments/assets/0898b1ce-09f0-439f-bcc1-cfa029bfad0c" />
 <img width="677" height="465" alt="image" src="https://github.com/user-attachments/assets/03e594ab-af4a-44e2-892f-7ebcc9f886b1" />
 <img width="914" height="687" alt="image" src="https://github.com/user-attachments/assets/ea4bd8b4-97c1-43a1-86f7-2f8bcc3e75b2" />
 
+</details>
 
 
 ## Domain Naming Master
