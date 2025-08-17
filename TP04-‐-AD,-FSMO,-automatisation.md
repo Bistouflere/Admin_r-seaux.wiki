@@ -248,4 +248,7 @@ Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est �
 
 
 ## PDC Emulator
+<img width="918" height="691" alt="image" src="https://github.com/user-attachments/assets/45b9d101-178b-4414-b3ee-ce995baa8fa2" />
+
+
 ## Infrastructure Master
