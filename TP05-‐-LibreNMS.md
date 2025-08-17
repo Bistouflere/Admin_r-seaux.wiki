@@ -243,20 +243,25 @@ New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\SNMP\Parameters\
 <img width="1089" height="676" alt="image" src="https://github.com/user-attachments/assets/bcbd7f01-f503-40d7-ae6a-d7a1030d722c" />
 </details>
 
-- On renseigne simplement l'IP de la machine que l'on veut monitorer 
+- On renseigne simplement l'IP de la machine que l'on veut monitorer et on ajoute.
 
 <details>
 <summary>Images</summary>
 <img width="1100" height="695" alt="image" src="https://github.com/user-attachments/assets/0c51f94e-668b-44c8-987b-aa21237bd1d9" />
 </details>
 
+- Et voilà notre machine est ajoutée.
 
-
-<img width="913" height="693" alt="image" src="https://github.com/user-attachments/assets/fddf3f73-cbe9-409e-ae31-fcc516ec1408" />
-<img width="906" height="686" alt="image" src="https://github.com/user-attachments/assets/1bf6eec2-31c2-4ac9-af3a-a6abdbe5874c" />
-<img width="909" height="682" alt="image" src="https://github.com/user-attachments/assets/b7785499-4727-4b24-94f2-7bc8b14dd980" />
+<details>
+<summary>Images</summary>
 <img width="1101" height="691" alt="image" src="https://github.com/user-attachments/assets/a6b11eb7-6dad-4b44-9fb6-c802c487b712" />
+</details>
+
+- On répète l'opération pour notre 2eme machine (DC1) et voilà nous avons accès à tout le monitoring de nos machines !
+
+<details>
+<summary>Images</summary>
 <img width="1099" height="693" alt="image" src="https://github.com/user-attachments/assets/83937b43-2891-4e90-aa0b-bbe3b8b60d0e" />
 <img width="1099" height="681" alt="image" src="https://github.com/user-attachments/assets/3db20f8e-f4ab-4b18-a549-8f2d9e36cd67" />
-
+</details>
 
