@@ -95,7 +95,8 @@ Et voilà nous somme maintenant prêt pour tester les 5 rôles.
 
 ## Schema Master
 ### Transférer le rôle de Schema master du DC1 au DC2
-- Tout d'abord il faut installer le "snap-in" pour avoir accès à la bonne console grâce à la commande `regsvr32 schmmgmt.dll`.
+- On se rends sur DC2
+- Puis il faut installer le "snap-in" pour avoir accès à la bonne console grâce à la commande `regsvr32 schmmgmt.dll`.
 
 <details>
 <summary>Images</summary>
@@ -105,7 +106,23 @@ Et voilà nous somme maintenant prêt pour tester les 5 rôles.
 </details>
 
 
+- Puis on fait `win + r` et on tape mmc.exe
 
+<details>
+<summary>Images</summary>
+
+<img width="913" height="690" alt="image" src="https://github.com/user-attachments/assets/079f4c9d-e8b7-40b0-bef5-9356171eff8d" />
+
+</details>
+
+-
+<img width="675" height="465" alt="image" src="https://github.com/user-attachments/assets/f77fa06b-cb2b-41af-9ae3-7da42b70bfe0" />
+<img width="669" height="464" alt="image" src="https://github.com/user-attachments/assets/aa5541e1-181d-42f0-a33e-b59c930ccc2b" />
+<img width="911" height="691" alt="image" src="https://github.com/user-attachments/assets/6ce3589f-dc17-46be-b63c-979016fb3118" />
+<img width="601" height="425" alt="image" src="https://github.com/user-attachments/assets/ba1c31c1-1e71-4ef3-8543-f9873d168c5f" />
+<img width="677" height="464" alt="image" src="https://github.com/user-attachments/assets/0898b1ce-09f0-439f-bcc1-cfa029bfad0c" />
+<img width="677" height="465" alt="image" src="https://github.com/user-attachments/assets/03e594ab-af4a-44e2-892f-7ebcc9f886b1" />
+<img width="914" height="687" alt="image" src="https://github.com/user-attachments/assets/ea4bd8b4-97c1-43a1-86f7-2f8bcc3e75b2" />
 
 
 
