@@ -178,6 +178,14 @@ Maintenant que DC1 ne gère plus le rôle Schema Master on peut faire nos test.
 
 </details>
 
+Ou alors :
+<details>
+<summary>Images</summary>
+
+<img width="916" height="691" alt="image" src="https://github.com/user-attachments/assets/b319b6b9-34ab-486e-8e5c-b17ad0080929" />
+
+</details> 
+
 ### Conclusion
 Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est éteinds, on ne peux que lire les schéma mais pas créer d'attribut.
 
