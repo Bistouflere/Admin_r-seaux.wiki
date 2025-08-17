@@ -81,9 +81,34 @@ Note : si problème, consulter la doc du TP03.
 
 </details>
 
+- Maintenant on peut voir grâce à ``netdom query fsmo` que le DC1 détiens les 5 rôles.
+
+<details>
+<summary>Images</summary>
+
+<img width="912" height="688" alt="image" src="https://github.com/user-attachments/assets/edc098e8-cd7b-4992-8e27-822555e347c2" />
+
+</details>
+
 Et voilà nous somme maintenant prêt pour tester les 5 rôles.
 
+
 ## Schema Master
+### Transférer le rôle de Schema master du DC1 au DC2
+- Tout d'abord il faut installer le "snap-in" pour avoir accès à la bonne console grâce à la commande `regsvr32 schmmgmt.dll`.
+
+<details>
+<summary>Images</summary>
+
+<img width="912" height="689" alt="image" src="https://github.com/user-attachments/assets/4a212f27-de5c-4411-b1dd-2527440bdda2" />
+
+</details>
+
+
+
+
+
+
 ## Domain Naming Master
 ## RID Master
 ## PDC Emulator
