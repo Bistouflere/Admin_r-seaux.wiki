@@ -303,4 +303,8 @@ edit
 <img width="918" height="689" alt="image" src="https://github.com/user-attachments/assets/d43b0397-51f3-4c16-9b02-559be0f6c22b" />
 <img width="880" height="503" alt="image" src="https://github.com/user-attachments/assets/421c7867-66c7-4f35-8394-892b748ea4dc" />
 
+<img width="254" height="56" alt="Screenshot_136" src="https://github.com/user-attachments/assets/3dc50fbe-1e16-4a1a-b2e6-b7489e873de7" />
+<img width="864" height="610" alt="Screenshot_137" src="https://github.com/user-attachments/assets/f5694624-d634-40fc-aeb1-7ad039797d86" />
 
+<img width="293" height="59" alt="Screenshot_138" src="https://github.com/user-attachments/assets/405189fb-4acb-40c4-8a9e-409d387d63eb" />
+<img width="869" height="646" alt="Screenshot_139" src="https://github.com/user-attachments/assets/07c2b7fe-038e-4371-8d9f-a6d596158e92" />
