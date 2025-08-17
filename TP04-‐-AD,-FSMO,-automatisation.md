@@ -305,10 +305,43 @@ Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est �
 
 
 
+
+
+
+
+
+
+
+<details>
+<summary>Images</summary>
+
+
+</details>
+
 # Partie 2 
+## Objectif
+Dans ce TP nous allons configurer un moyen pour les RH de rajouter/supprimer des users de l'active directory sans qu'il n'y ait complètement accès. Pour cela nous devrons d'abord configurer un dossier file sharing modifiable uniquement pour un membre du groupe RH puis et dans ce dossier se trouvera un fichier Excel (.csv) où RH pourra indiquer les users à créer ou à supprimer. Ensuite coté serveur, un scheduler s'occupera de lancer toutes les heures un script qui lit les données du fichier .csv et de créer/supprimer réellement les users dans l'AD.
+
+## Nouveau groupe
+- Tout d'abord on créer le nouveau groupe
+
+<details>
+<summary>Images</summary>
+
 <img width="916" height="686" alt="image" src="https://github.com/user-attachments/assets/050f5dfc-5ef7-4e8d-9549-854bbe98b2c8" />
-<img width="919" height="686" alt="image" src="https://github.com/user-attachments/assets/eaabaaa5-ce3b-4226-bd2c-4c811d6d6b5b" />
+
+</details>
+
+- Puis on y assigne un user (ici Timothy)
+
+<details>
+<summary>Images</summary>
 <img width="915" height="685" alt="image" src="https://github.com/user-attachments/assets/5620acb9-170a-4e71-a08f-11b7819cb0db" />
+</details>
+
+## File sharing
+- 
+
 <img width="695" height="514" alt="image" src="https://github.com/user-attachments/assets/77c520ae-e61a-4158-96cd-e11d891c12a3" />
 <img width="698" height="548" alt="image" src="https://github.com/user-attachments/assets/531fc90f-f159-4ddc-b490-9533d32c7175" />
 <img width="734" height="548" alt="image" src="https://github.com/user-attachments/assets/73f97f90-4819-4fdd-b5fc-5e73b9d9484c" />
