@@ -266,7 +266,8 @@ et avec l'ancien MDP
 
 - Donc sans l'infrastructure master les références inter domaines ne sont pas mise à jour correctement.
 
-
+# Partie 2 
+<img width="916" height="686" alt="image" src="https://github.com/user-attachments/assets/050f5dfc-5ef7-4e8d-9549-854bbe98b2c8" />
 
 
 
