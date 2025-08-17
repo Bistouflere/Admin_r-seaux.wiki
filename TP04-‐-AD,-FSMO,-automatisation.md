@@ -260,3 +260,4 @@ et avec l'ancien MDP
 - Pour conclure tant que le DC qui a le role PDCEmulator n'est pas actif la cohérence immédiate des MDP dans le domaine est compromise.
 
 ## Infrastructure Master
+<img width="863" height="225" alt="image" src="https://github.com/user-attachments/assets/32c6309e-d23a-4e05-9670-0d1bef2c2232" />
