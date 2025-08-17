@@ -249,7 +249,7 @@ Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est �
 
 ## PDC Emulator
 ### Changer le rôle vers le DC2
-- Dans powershell executer ces commandes : `Import-Module ActiveDirectory`, `Move-ADDirectoryServerOperationMasterRole -Identity "DC2" -OperationMasterRole RIDMaster`, `netdom query fsmo`
+- Dans powershell executer ces commandes : `Import-Module ActiveDirectory`, `Move-ADDirectoryServerOperationMasterRole -Identity "DC2" -OperationMasterRole PDCEmulator`, `netdom query fsmo`
 
 <details>
 <summary>Images</summary>
@@ -286,12 +286,24 @@ Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est �
 - Ca fonctionne. Pour conclure, tant que le DC qui a le rôle PDCEmulator n'est pas actif la cohérence immédiate des MDP dans le domaine est compromise. On ne peut donc pas correctement redéfinir un password sur les users.
 
 
-## Infrastructure Master
-<img width="863" height="225" alt="image" src="https://github.com/user-attachments/assets/32c6309e-d23a-4e05-9670-0d1bef2c2232" />
 
+
+## Infrastructure Master
+### Changer le rôle vers le DC2
+- Dans powershell executer ces commandes : `Import-Module ActiveDirectory`, `Move-ADDirectoryServerOperationMasterRole -Identity "DC2" -OperationMasterRole InfrastructureMaster`, `netdom query fsmo`
+
+<details>
+<summary>Images</summary>
+<img width="863" height="225" alt="image" src="https://github.com/user-attachments/assets/32c6309e-d23a-4e05-9670-0d1bef2c2232" />
+</details>
+
+### Tests
 - Pour faire les test il nous faudrait créer on nouveau domaine et donc une nouvelle machine Windows mais nous ne le feront pas car un peu trop complexe pour ce que c'est. Mais si nous le faisions voici ce qu'il se passerait : le déplacement de l'objet est bien effectué mais dans les références croisées le groupe peut encore afficher l'ancienne référence (ancien SID, ancien DN).
 
-- Donc sans l'infrastructure master les références inter domaines ne sont pas mise à jour correctement.
+- Donc sans l'infrastructure master les références inter-domaines ne sont pas mise à jour correctement.
+
+
+
 
 # Partie 2 
 <img width="916" height="686" alt="image" src="https://github.com/user-attachments/assets/050f5dfc-5ef7-4e8d-9549-854bbe98b2c8" />
