@@ -202,6 +202,37 @@ Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est �
 
 </details>
 
+### Tester
+- On coupe le DC2
+
+<details>
+<summary>Images</summary>
+
+<img width="916" height="688" alt="image" src="https://github.com/user-attachments/assets/b0cfa645-8128-4529-9ef4-c3a82d34a159" />
+
+</details>
+
+- Essayez d'ajouter un nouveau domaine à la forêt en utilisant l'outil "Active Directory Domains and Trusts". On ne peut pas ajouter de nouveau domaine.
+
+<details>
+<summary>Images</summary>
+
+<img width="776" height="536" alt="image" src="https://github.com/user-attachments/assets/c4245e1a-5de1-4919-ae12-7f66e78abeb1" />
+
+</details>
+
+- C'est le cas car nous ne somme pas Domain Naming Master sur DC1, les doits nécessaires ne peuvent donc pas être validés.
+
+
 ## RID Master
+### Changer le rôle vers le DC2
+- Dans powershell executer ces commandes : `Import-Module ActiveDirectory`, `Move-ADDirectoryServerOperationMasterRole -Identity "DC2" -OperationMasterRole RIDMaster`, `netdom query fsmo`
+
+<details>
+<summary>Images</summary>
+<img width="873" height="548" alt="image" src="https://github.com/user-attachments/assets/953da987-4e24-4a37-a4cf-a1c44bcc28fd" />
+</details>
+
+
 ## PDC Emulator
 ## Infrastructure Master
