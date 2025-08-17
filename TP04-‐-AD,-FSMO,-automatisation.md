@@ -286,6 +286,8 @@ et avec l'ancien MDP
 
 - Maxime ne peut pas
 
+<img width="912" height="686" alt="image" src="https://github.com/user-attachments/assets/8860868d-e829-4808-a98c-b7909abbfb2d" />
+<img width="919" height="692" alt="image" src="https://github.com/user-attachments/assets/39e20258-1e35-49a6-b265-7d86d65c98c7" />
 
 
 
