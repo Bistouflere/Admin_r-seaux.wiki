@@ -248,16 +248,43 @@ Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est �
 
 
 ## PDC Emulator
+### Changer le rôle vers le DC2
+- Dans powershell executer ces commandes : `Import-Module ActiveDirectory`, `Move-ADDirectoryServerOperationMasterRole -Identity "DC2" -OperationMasterRole RIDMaster`, `netdom query fsmo`
+
+<details>
+<summary>Images</summary>
 <img width="918" height="691" alt="image" src="https://github.com/user-attachments/assets/45b9d101-178b-4414-b3ee-ce995baa8fa2" />
+</details>
+
+
+### Tester
+
+- On éteints DC2 puis on essaye de reset le password d'un user
+
+<details>
+<summary>Images</summary>
 <img width="673" height="473" alt="image" src="https://github.com/user-attachments/assets/80fac926-6377-4539-bea7-6f6be988b92d" />
 <img width="675" height="480" alt="image" src="https://github.com/user-attachments/assets/008d52f1-d897-479d-bcf0-7fd7f7685e2a" />
 <img width="674" height="480" alt="image" src="https://github.com/user-attachments/assets/18755a29-da5c-4f31-a65e-d38ea8c8ecc2" />
+</details>
+
+- Puis on essaye de s'y connecter avec le nouveau password
+
+<details>
+<summary>Images</summary>
 <img width="919" height="692" alt="image" src="https://github.com/user-attachments/assets/17a7e8a8-12ad-4f23-a713-9f53da813c6a" />
 <img width="910" height="690" alt="image" src="https://github.com/user-attachments/assets/745e04b1-9f7b-41b4-b881-21f706f13b54" />
-et avec l'ancien MDP
-<img width="916" height="688" alt="image" src="https://github.com/user-attachments/assets/0e847f23-1d36-421e-af47-933eab17fc8e" />
+</details>
 
-- Pour conclure tant que le DC qui a le role PDCEmulator n'est pas actif la cohérence immédiate des MDP dans le domaine est compromise.
+- ça ne fonctionne pas, on essaie avec l'ancien password
+
+<details>
+<summary>Images</summary>
+<img width="916" height="688" alt="image" src="https://github.com/user-attachments/assets/0e847f23-1d36-421e-af47-933eab17fc8e" />
+</details>
+
+- Ca fonctionne. Pour conclure, tant que le DC qui a le rôle PDCEmulator n'est pas actif la cohérence immédiate des MDP dans le domaine est compromise. On ne peut donc pas correctement redéfinir un password sur les users.
+
 
 ## Infrastructure Master
 <img width="863" height="225" alt="image" src="https://github.com/user-attachments/assets/32c6309e-d23a-4e05-9670-0d1bef2c2232" />
