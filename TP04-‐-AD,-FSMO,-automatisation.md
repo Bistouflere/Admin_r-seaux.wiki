@@ -388,12 +388,63 @@ On va mettre en place un dossier partagé entre tout les users, seul HR pourra l
 
 - Ca ne fonctionne pas, on a donc bien on dossier modifiable que par le groupe RH.
 
+Maintenant on va faire les scripts qui vont créer/supprimer les users
 
-<img width="917" height="697" alt="image" src="https://github.com/user-attachments/assets/d7fa7318-8134-47de-8cea-460f8a8a2161" />
+- fais un dossier Scripts et on y mets ces 2 scripts : `CreateUsers.ps1`
+```
+# Chemin du fichier CSV
+$csvPath = "\\10.42.1.1\HRShare\creation.csv"
 
-- faire les scripts
-<img width="920" height="690" alt="image" src="https://github.com/user-attachments/assets/3c7de970-84fa-437d-b47f-c775f6328157" />
-<img width="711" height="507" alt="image" src="https://github.com/user-attachments/assets/e5a671ae-26c6-4342-9aa7-de0dfb788b1e" />
+# Importer le CSV
+$users = Import-Csv $csvPath
+
+foreach ($user in $users) {
+    $username = $user.Username
+    $password = $user.Password
+
+    # Vérifier si l'utilisateur existe déjà
+    if (-not (Get-ADUser -Filter {SamAccountName -eq $username})) {
+        # Créer le nouvel utilisateur
+        New-ADUser `
+            -SamAccountName $username `
+            -Name $user.Name `
+            -GivenName $user.FirstName `
+            -Surname $user.LastName `
+            -AccountPassword (ConvertTo-SecureString $password -AsPlainText -Force) `
+            -Enabled $true
+
+        Write-Host "Utilisateur $username créé avec succès."
+    } else {
+        Write-Host "Utilisateur $username existe déjà."
+    }
+}
+```
+
+- et `DeleteUsers.ps1`
+
+```
+# Chemin du fichier CSV
+$csvPath = "\\10.42.1.1\HRShare\suppression.csv"
+
+# Importer le CSV
+$users = Import-Csv $csvPath
+
+foreach ($user in $users) {
+    $username = $user.Username
+
+    # Vérifier si l'utilisateur existe
+    $adUser = Get-ADUser -Filter {SamAccountName -eq $username}
+    if ($adUser) {
+        # Supprimer l'utilisateur
+        Remove-ADUser -Identity $adUser -Confirm:$false
+        Write-Host "Utilisateur $username supprimé avec succès."
+    } else {
+        Write-Host "Utilisateur $username non trouvé."
+    }
+}
+```
+
+
 <img width="921" height="696" alt="image" src="https://github.com/user-attachments/assets/24f0b4de-8985-4e25-9e35-9df3c4cdcc63" />
 edit
 <img width="918" height="693" alt="image" src="https://github.com/user-attachments/assets/ab07526f-d84c-4f21-9513-a22395156c44" />
