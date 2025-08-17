@@ -280,6 +280,13 @@ et avec l'ancien MDP
 <img width="919" height="690" alt="image" src="https://github.com/user-attachments/assets/4e71d020-9263-442f-bd41-3853ba477d43" />
 <img width="918" height="690" alt="image" src="https://github.com/user-attachments/assets/f0baa1c1-95da-469a-8af9-a8dfe3b59645" />
 
+- Timothy peut modifier
+
+<img width="922" height="694" alt="image" src="https://github.com/user-attachments/assets/9383f1e7-b637-4e7b-9a04-5613b073c56f" />
+
+- Maxime ne peut pas
+
+
 
 
 
