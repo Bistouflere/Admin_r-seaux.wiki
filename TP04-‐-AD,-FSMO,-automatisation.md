@@ -370,12 +370,13 @@ On va mettre en place un dossier partagé entre tout les users, seul HR pourra l
 </details>
 
 
-<img width="919" height="690" alt="image" src="https://github.com/user-attachments/assets/4e71d020-9263-442f-bd41-3853ba477d43" />
+- On peut alors tester : on se connecte à l'utilisateur Timothy depuis n'importe quelle machine qui est dans le domaine, on accède au dossier partagé et on tente d'y créer un fichier
+
+<details>
+<summary>Images</summary>
 <img width="918" height="690" alt="image" src="https://github.com/user-attachments/assets/f0baa1c1-95da-469a-8af9-a8dfe3b59645" />
-
-- Timothy peut modifier
-
 <img width="922" height="694" alt="image" src="https://github.com/user-attachments/assets/9383f1e7-b637-4e7b-9a04-5613b073c56f" />
+</details>
 
 - Maxime ne peut pas
 
