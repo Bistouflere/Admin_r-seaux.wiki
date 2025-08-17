@@ -8,9 +8,15 @@ Nous allons approfondir les notions de rôles FSMO (Flexible Single Master Opera
 - PDC Emulator
 - Infrastructure Master
 
-Pour réaliser nos tests, nous allons légèrement modifier notre infrastructure. Au départ, nous ne disposions que d’un seul contrôleur de domaine (DC) qui détenait l’ensemble des rôles. Dans le cadre de ce TP, nous allons promouvoir notre machine cliente en tant que second DC. Ensuite, pour chaque rôle que nous souhaitons tester, nous transférerons ce rôle vers le nouveau DC. Ainsi, le premier DC conservera tous les rôles, à l’exception de celui en cours de test, qui sera temporairement attribué au second DC.
-<br>
-- Première étape : promouvoir le client en DC. Pour faire ça on va commencer par changer son nom
+Pour réaliser nos tests, nous allons légèrement modifier notre infrastructure. Au départ, nous ne disposions que d’un seul contrôleur de domaine (DC) qui détenait l’ensemble des rôles. Dans le cadre de ce TP, nous allons promouvoir notre machine cliente en tant que second DC. Ensuite, pour chaque rôle que nous souhaitons tester, nous transférerons ce rôle vers le nouveau DC. Ainsi, le premier DC conservera tous les rôles, à l’exception de celui en cours de test, qui sera temporairement attribué au second DC. Pour commencer on va configurer le client pour qu'il soit notre 2eme DC :
+
+- Changer son nom pour DC2
+
+- Configurer l'heure
+
+- Lui mettre une IP statique (au lieu de DHCP)
+
+- Le promouvoir en DC
 
 
 ## Schema Master
