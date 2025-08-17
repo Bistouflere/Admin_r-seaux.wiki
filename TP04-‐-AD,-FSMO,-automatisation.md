@@ -293,6 +293,8 @@ et avec l'ancien MDP
 
 <img width="917" height="697" alt="image" src="https://github.com/user-attachments/assets/d7fa7318-8134-47de-8cea-460f8a8a2161" />
 
-
+- faire les scripts
+<img width="920" height="690" alt="image" src="https://github.com/user-attachments/assets/3c7de970-84fa-437d-b47f-c775f6328157" />
+<img width="711" height="507" alt="image" src="https://github.com/user-attachments/assets/e5a671ae-26c6-4342-9aa7-de0dfb788b1e" />
 
 
