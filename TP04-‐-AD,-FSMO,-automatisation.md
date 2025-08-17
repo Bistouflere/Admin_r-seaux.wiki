@@ -146,6 +146,41 @@ Et voilà nous somme maintenant prêt pour tester les 5 rôles.
 
 </details>
 
+### Tests
+Maintenant que DC1 ne gère plus le rôle Schema Master on peut faire nos test.
+
+- Éteindre le contrôleur de domaine détenant le rôle de Schema Master (DC2).
+
+<details>
+<summary>Images</summary>
+
+<img width="1919" height="809" alt="image" src="https://github.com/user-attachments/assets/0167cc3b-ed17-49f0-b56c-4f66f2ad1a38" />
+
+</details>
+
+- Tenter d'ajouter un nouvel attribut au schéma Active Directory en utilisant ADSI Edit sur DC1.
+
+<details>
+<summary>Images</summary>
+
+<img width="913" height="688" alt="image" src="https://github.com/user-attachments/assets/60279af6-45a3-4405-8c5c-0abd98188816" />
+<img width="772" height="512" alt="image" src="https://github.com/user-attachments/assets/41f31528-0811-4ce7-8db4-b8cc493896dc" />
+<img width="769" height="510" alt="image" src="https://github.com/user-attachments/assets/d9157b89-1154-479d-a14d-821cbfe933d7" />
+
+</details>
+
+- Comme on peut le voir sur l'image, on ne peut pas faire de nouveau attribut
+
+<details>
+<summary>Images</summary>
+
+<img width="915" height="691" alt="image" src="https://github.com/user-attachments/assets/3aee6f0a-ad81-4bb9-a9be-80a858922ea1" />
+
+</details>
+
+### Conclusion
+
+
 
 ## Domain Naming Master
 ## RID Master
