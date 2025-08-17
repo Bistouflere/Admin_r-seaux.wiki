@@ -37,6 +37,7 @@ Puis redémarrer le serveur.
 <summary>Images</summary>
 
 <img width="916" height="688" alt="image" src="https://github.com/user-attachments/assets/2261bc0b-0e9c-45f5-8c84-b0a16b013f8d" />
+<img width="909" height="685" alt="image" src="https://github.com/user-attachments/assets/3defaf05-6681-43b7-abb6-c5c1c1134827" />
 
 </details>
 
