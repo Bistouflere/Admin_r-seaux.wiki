@@ -370,7 +370,7 @@ On va mettre en place un dossier partagé entre tout les users, seul HR pourra l
 </details>
 
 
-- On peut alors tester : on se connecte à l'utilisateur Timothy depuis n'importe quelle machine qui est dans le domaine, on accède au dossier partagé et on tente d'y créer un fichier
+- On peut alors tester : on se connecte à l'utilisateur Timothy (groupe HR) depuis n'importe quelle machine qui est dans le domaine, on accède au dossier partagé et on tente d'y créer un fichier
 
 <details>
 <summary>Images</summary>
@@ -378,12 +378,16 @@ On va mettre en place un dossier partagé entre tout les users, seul HR pourra l
 <img width="922" height="694" alt="image" src="https://github.com/user-attachments/assets/9383f1e7-b637-4e7b-9a04-5613b073c56f" />
 </details>
 
-- Maxime ne peut pas
+- Ca fonctionne, on fait la même chose mais sur l'utilisatreur maxime (groupe etudiants)
 
+<details>
+<summary>Images</summary>
 <img width="912" height="686" alt="image" src="https://github.com/user-attachments/assets/8860868d-e829-4808-a98c-b7909abbfb2d" />
 <img width="919" height="692" alt="image" src="https://github.com/user-attachments/assets/39e20258-1e35-49a6-b265-7d86d65c98c7" />
+</details>
 
--
+- Ca ne fonctionne pas, on a donc bien on dossier modifiable que par le groupe RH.
+
 
 <img width="917" height="697" alt="image" src="https://github.com/user-attachments/assets/d7fa7318-8134-47de-8cea-460f8a8a2161" />
 
