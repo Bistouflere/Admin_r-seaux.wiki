@@ -179,10 +179,12 @@ Maintenant que DC1 ne gère plus le rôle Schema Master on peut faire nos test.
 </details>
 
 ### Conclusion
-
+Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est éteinds, on ne peux que lire les schéma mais pas créer d'attribut.
 
 
 ## Domain Naming Master
+
+
 ## RID Master
 ## PDC Emulator
 ## Infrastructure Master
