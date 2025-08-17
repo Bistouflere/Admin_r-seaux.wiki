@@ -184,7 +184,7 @@ services:
 - Puis on lance le tout grâce à `docker compose up`
 
 <details>
-<summary>Config</summary>
+<summary>Images</summary>
 <img width="970" height="537" alt="image" src="https://github.com/user-attachments/assets/6d344018-74c1-457d-b479-18d0712e2b49" />
 <img width="965" height="541" alt="image" src="https://github.com/user-attachments/assets/d627a084-6c17-41e3-a272-23c2afcc7570" />
 </details>
@@ -192,21 +192,28 @@ services:
 - Ensuite on se connecte à LibreNMS via `http://10.42.1.11:8000` et on finis l'installation 
 
 <details>
-<summary>Config</summary>
+<summary>Images</summary>
 <img width="1099" height="689" alt="image" src="https://github.com/user-attachments/assets/792cdd3b-56f1-41aa-b768-a45aebb44cf8" />
 </details>
 
 - On créer un compte admin
 
 <details>
-<summary>Config</summary>
+<summary>Images</summary>
 <img width="1097" height="692" alt="image" src="https://github.com/user-attachments/assets/ab29e1ec-c4a2-4ded-afce-380365dce443" />
 </details>
 
-- 
 
-<img width="1101" height="686" alt="image" src="https://github.com/user-attachments/assets/d553cacd-d3ff-414e-9cc2-10fb60d4abee" />
+# Ajout des machines au monitoring LibreNMS
+Nous allons utiliser SNMP sur les machines Windows pour les lier à notre server LibreNMS pour faire du monitoring dessus. C'est moins intuitif à faire que sur linux donc voici les étapes.
+
+- On ajoute SNMP
+
+<details>
+<summary>Images</summary>
 <img width="914" height="688" alt="image" src="https://github.com/user-attachments/assets/3ce700ee-0cef-4f9e-bdb6-6d719a1ee47e" />
+</details>
+
 <img width="909" height="687" alt="image" src="https://github.com/user-attachments/assets/031bd172-6c7e-4a9f-92a6-de1986e3d69a" />
 <img width="1089" height="676" alt="image" src="https://github.com/user-attachments/assets/bcbd7f01-f503-40d7-ae6a-d7a1030d722c" />
 <img width="1100" height="695" alt="image" src="https://github.com/user-attachments/assets/0c51f94e-668b-44c8-987b-aa21237bd1d9" />
