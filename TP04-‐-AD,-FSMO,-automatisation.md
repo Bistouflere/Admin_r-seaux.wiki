@@ -65,6 +65,19 @@ Puis redémarrer le serveur.
 
 <img width="915" height="694" alt="image" src="https://github.com/user-attachments/assets/1204f204-6c36-4cdf-aec2-cef00e28eb05" />
 
+- On a un message d'erreur 
+
+<img width="679" height="504" alt="image" src="https://github.com/user-attachments/assets/93028cb8-1a36-45af-aaad-1f76c241f03e" />
+
+- Il faut donc choisi explicitement le compte admin.
+
+<img width="915" height="685" alt="image" src="https://github.com/user-attachments/assets/c83aa065-2505-4970-86c2-50f05cc26be6" />
+
+- Le reste on laisse tout par défaut et on peut installer.
+
+Note : si problème, consulter la doc du TP03.
+
+<img width="914" height="687" alt="image" src="https://github.com/user-attachments/assets/f6edfdca-03ce-435b-a477-24e4613d90f6" />
 
 </details>
 
