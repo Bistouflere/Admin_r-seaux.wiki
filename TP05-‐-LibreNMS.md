@@ -4,11 +4,30 @@ Nous allons monitorer nos 2 machines Windows server grâce à LibreNMS. Pour fai
 # Installation et configuration de LibreNMS
 - Tout d'abord nous installons une nouvelle VM debian (voir TP1 pour cette étape).
 
-- Ensuite on va installer toutes les dépendances 
+- Ensuite on va installer Docker :
 
+```
+apt-get update  
+apt-get install ca-certificates curl  
+install -m 0755 -d /etc/apt/keyrings  
+curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc  
+chmod a+r /etc/apt/keyrings/docker.asc  
+echo \  
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian \  
+  $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \  
+  tee /etc/apt/sources.list.d/docker.list > /dev/null  
+apt-get update  
+```
 
-***
+- Pour vérifier que Docker fonctionne on peut faire docker run hello-world
+
+<details>
+<summary>Images</summary>
 <img width="1094" height="679" alt="image" src="https://github.com/user-attachments/assets/af13015a-d37d-434f-bafb-29f2f6e1383d" />
+</details>
+
+
+
 
 ```
 version: "3.8"
