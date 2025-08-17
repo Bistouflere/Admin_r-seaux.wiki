@@ -257,5 +257,6 @@ Etant donnée qu'on a plus le rôle de Schema Master et que le DC2 qui l'a est �
 et avec l'ancien MDP
 <img width="916" height="688" alt="image" src="https://github.com/user-attachments/assets/0e847f23-1d36-421e-af47-933eab17fc8e" />
 
+- Pour conclure tant que le DC qui a le role PDCEmulator n'est pas actif la cohérence immédiate des MDP dans le domaine est compromise.
 
 ## Infrastructure Master
