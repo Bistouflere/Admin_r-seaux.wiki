@@ -207,7 +207,7 @@ services:
 # Ajout des machines au monitoring LibreNMS
 Nous allons utiliser SNMP sur les machines Windows pour les lier à notre server LibreNMS pour faire du monitoring dessus. C'est moins intuitif à faire que sur linux donc voici les étapes.
 
-- On ajoute SNMP
+- Sur la machine qu'on veut monitorer (ici Clinet1), on ajoute SNMP
 
 <details>
 <summary>Images</summary>
@@ -217,16 +217,11 @@ Nous allons utiliser SNMP sur les machines Windows pour les lier à notre server
 - Puis sur powershell on fait ces 2 commandes :
 
 <details>
-<summary>Commande 1</summary>
+<summary>Commandes</summary>
 
 ```
 New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\SNMP\Parameters\ValidCommunities" -Name "public" -PropertyType DWORD -Value 4 -Force 1
 ```
-
-</details>
-
-<details>
-<summary>Commande 2</summary>
 
 ```
 New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\SNMP\Parameters\PermittedManagers" -Name "1" -PropertyType String -Value "10.42.1.11" -Force
@@ -238,13 +233,25 @@ New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\SNMP\Parameters\
 
 <details>
 <summary>Images</summary>
+<img width="909" height="687" alt="image" src="https://github.com/user-attachments/assets/031bd172-6c7e-4a9f-92a6-de1986e3d69a" />
+</details>
+
+- On retourne sur la machine LibreNMS et on fait `add device`
+
+<details>
+<summary>Images</summary>
+<img width="1089" height="676" alt="image" src="https://github.com/user-attachments/assets/bcbd7f01-f503-40d7-ae6a-d7a1030d722c" />
+</details>
+
+- On renseigne simplement l'IP de la machine que l'on veut monitorer 
+
+<details>
+<summary>Images</summary>
+<img width="1100" height="695" alt="image" src="https://github.com/user-attachments/assets/0c51f94e-668b-44c8-987b-aa21237bd1d9" />
 </details>
 
 
 
-<img width="909" height="687" alt="image" src="https://github.com/user-attachments/assets/031bd172-6c7e-4a9f-92a6-de1986e3d69a" />
-<img width="1089" height="676" alt="image" src="https://github.com/user-attachments/assets/bcbd7f01-f503-40d7-ae6a-d7a1030d722c" />
-<img width="1100" height="695" alt="image" src="https://github.com/user-attachments/assets/0c51f94e-668b-44c8-987b-aa21237bd1d9" />
 <img width="913" height="693" alt="image" src="https://github.com/user-attachments/assets/fddf3f73-cbe9-409e-ae31-fcc516ec1408" />
 <img width="906" height="686" alt="image" src="https://github.com/user-attachments/assets/1bf6eec2-31c2-4ac9-af3a-a6abdbe5874c" />
 <img width="909" height="682" alt="image" src="https://github.com/user-attachments/assets/b7785499-4727-4b24-94f2-7bc8b14dd980" />
